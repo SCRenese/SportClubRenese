@@ -13818,6 +13818,12 @@
  ],
  "notizie": [
   {
+   "titolo": "Aggiornato l’Archivio grazie al contributo di Flavio Lucca",
+   "url": "https://ficsf.it/2026/12/aggiornato-larchivio-grazie-al-contributo-di-flavio-lucca/",
+   "data": "2026-12-01",
+   "club": false
+  },
+  {
    "titolo": "Corso formazione allenatori primo livello F.I.C.S.F. 2026",
    "url": "https://ficsf.it/2026/11/corso-formazione-allenatori-primo-livello-f-i-c-s-f-2026/",
    "data": "2026-11-26",
@@ -13884,12 +13890,6 @@
    "club": false
   },
   {
-   "titolo": "La scomparsa di Mauro Amicabile",
-   "url": "https://ficsf.it/2026/11/la-scomparsa-di-mauro-amicabile/",
-   "data": "2026-11-05",
-   "club": false
-  },
-  {
    "titolo": "Gran Fondo Jole Elba: tutti i vincitori della gara di Porto Ceresio",
    "url": "https://ficsf.it/2026/10/gran-fondo-jole-elba-tutti-i-vincitori-della-gara-di-porto-ceresio/",
    "data": "2026-10-26",
@@ -13941,6 +13941,6 @@
  "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
  "stato": "ok",
  "messaggio": "",
- "aggiornato": "2026-11-30T05:48:35+00:00",
- "controllato": "2026-11-30T05:48:35+00:00"
+ "aggiornato": "2026-12-02T06:43:18+00:00",
+ "controllato": "2026-12-02T06:43:18+00:00"
 }
