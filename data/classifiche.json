@@ -13818,6 +13818,12 @@
  ],
  "notizie": [
   {
+   "titolo": "Esami corso di formazione allenatori di 1° livello",
+   "url": "https://ficsf.it/2026/12/esami-corso-di-formazione-allenatori-di-1-livello/",
+   "data": "2026-12-03",
+   "club": false
+  },
+  {
    "titolo": "Aggiornato l’Archivio grazie al contributo di Flavio Lucca",
    "url": "https://ficsf.it/2026/12/aggiornato-larchivio-grazie-al-contributo-di-flavio-lucca/",
    "data": "2026-12-01",
@@ -13884,12 +13890,6 @@
    "club": false
   },
   {
-   "titolo": "Mercoledì 25 novembre convegno sulla violenza di genere e il safeguarding",
-   "url": "https://ficsf.it/2026/11/mercoledi-25-novembre-convegno-sulla-violenza-di-genere-e-il-safeguarding/",
-   "data": "2026-11-06",
-   "club": false
-  },
-  {
    "titolo": "Gran Fondo Jole Elba: tutti i vincitori della gara di Porto Ceresio",
    "url": "https://ficsf.it/2026/10/gran-fondo-jole-elba-tutti-i-vincitori-della-gara-di-porto-ceresio/",
    "data": "2026-10-26",
@@ -13941,6 +13941,6 @@
  "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
  "stato": "ok",
  "messaggio": "",
- "aggiornato": "2026-12-02T06:43:18+00:00",
- "controllato": "2026-12-02T06:43:18+00:00"
+ "aggiornato": "2026-12-04T05:40:14+00:00",
+ "controllato": "2026-12-04T05:40:14+00:00"
 }
