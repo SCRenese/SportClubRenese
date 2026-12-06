@@ -13818,6 +13818,12 @@
  ],
  "notizie": [
   {
+   "titolo": "Gozzetto ligure: presentato il progetto Bisagno",
+   "url": "https://ficsf.it/2026/12/gozzetto-ligure-presentato-il-progetto-bisagno/",
+   "data": "2026-12-05",
+   "club": false
+  },
+  {
    "titolo": "Esami corso di formazione allenatori di 1° livello",
    "url": "https://ficsf.it/2026/12/esami-corso-di-formazione-allenatori-di-1-livello/",
    "data": "2026-12-03",
@@ -13884,12 +13890,6 @@
    "club": false
   },
   {
-   "titolo": "Domenica 8 novembre il Palio di San Martino 2026",
-   "url": "https://ficsf.it/2026/11/domenica-8-novembre-il-palio-di-san-martino-2026/",
-   "data": "2026-11-07",
-   "club": false
-  },
-  {
    "titolo": "Gran Fondo Jole Elba: tutti i vincitori della gara di Porto Ceresio",
    "url": "https://ficsf.it/2026/10/gran-fondo-jole-elba-tutti-i-vincitori-della-gara-di-porto-ceresio/",
    "data": "2026-10-26",
@@ -13941,6 +13941,6 @@
  "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
  "stato": "ok",
  "messaggio": "",
- "aggiornato": "2026-12-04T05:40:14+00:00",
- "controllato": "2026-12-04T05:40:14+00:00"
+ "aggiornato": "2026-12-06T05:31:29+00:00",
+ "controllato": "2026-12-06T05:31:29+00:00"
 }
