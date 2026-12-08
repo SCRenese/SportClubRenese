@@ -13938,8 +13938,9 @@
    "club": false
   }
  ],
- "stato": "parziale",
- "messaggio": "Ultimo controllo: pagina classifiche non raggiungibile (Nessuna pagina classifiche con PDF trovata). Restano i dati letti in precedenza.",
- "aggiornato": "2026-12-07T05:47:21+00:00",
- "controllato": "2026-12-07T05:47:21+00:00"
+ "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
+ "stato": "ok",
+ "messaggio": "",
+ "aggiornato": "2026-12-08T05:32:25+00:00",
+ "controllato": "2026-12-08T05:32:25+00:00"
 }
