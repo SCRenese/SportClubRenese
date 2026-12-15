@@ -13818,6 +13818,18 @@
  ],
  "notizie": [
   {
+   "titolo": "Sabato 19 dicembre torna la “Staffetta di Natale”",
+   "url": "https://ficsf.it/2026/12/sabato-19-dicembre-torna-la-staffetta-di-natale/",
+   "data": "2026-12-13",
+   "club": false
+  },
+  {
+   "titolo": "Il Club Sportivo Urania trionfa nella Coppa d’Inverno",
+   "url": "https://ficsf.it/2026/12/il-club-sportivo-urania-trionfa-nella-coppa-dinverno/",
+   "data": "2026-12-13",
+   "club": false
+  },
+  {
    "titolo": "Domenica 13 dicembre a Osteno la Coppa d’Inverno ORDINI PARTENZA",
    "url": "https://ficsf.it/2026/12/domenica-13-dicembre-a-osteno-la-coppa-dinverno/",
    "data": "2026-12-11",
@@ -13878,18 +13890,6 @@
    "club": false
   },
   {
-   "titolo": "“Safeguarding”: corso aggiornamento lunedì 30 novembre",
-   "url": "https://ficsf.it/2026/11/safeguarding-corso-aggiornamento-lunedi-30-novembre/",
-   "data": "2026-11-23",
-   "club": false
-  },
-  {
-   "titolo": "Corso di aggiornamento allenatori 2 dicembre 2026",
-   "url": "https://ficsf.it/2026/11/corso-di-aggiornamento-allenatori-2-dicembre-2026/",
-   "data": "2026-11-18",
-   "club": false
-  },
-  {
    "titolo": "Gran Fondo Jole Elba: tutti i vincitori della gara di Porto Ceresio",
    "url": "https://ficsf.it/2026/10/gran-fondo-jole-elba-tutti-i-vincitori-della-gara-di-porto-ceresio/",
    "data": "2026-10-26",
@@ -13938,8 +13938,9 @@
    "club": false
   }
  ],
- "stato": "parziale",
- "messaggio": "Ultimo controllo: pagina classifiche non raggiungibile (Nessuna pagina classifiche con PDF trovata). Restano i dati letti in precedenza.",
- "aggiornato": "2026-12-14T06:36:09+00:00",
- "controllato": "2026-12-14T06:36:09+00:00"
+ "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
+ "stato": "ok",
+ "messaggio": "",
+ "aggiornato": "2026-12-15T06:16:01+00:00",
+ "controllato": "2026-12-15T06:16:01+00:00"
 }
