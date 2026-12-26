@@ -2,9 +2,9 @@
  "fonte": "https://ficsf.it/classifiche/",
  "anno": 2026,
  "societa": {
-  "titolo": "11_classifica società anno 2026 agg 25 ottobre",
-  "url": "https://ficsf.it/wp-content/uploads/2026/11/11_classifica-societa-anno-2026-agg-25-ottobre.pdf",
-  "aggiornamento": "aggiornata al 25 ottobre",
+  "titolo": "12_classifica società anno 2026",
+  "url": "https://ficsf.it/wp-content/uploads/2026/12/12_classifica-societa-anno-2026-1.pdf",
+  "aggiornamento": "",
   "righe": [
    {
     "pos": 1,
@@ -119,22 +119,22 @@
    {
     "pos": 23,
     "societa": "REMIERA CANOTTIERI CANNAREGIO A.S.D.",
-    "punti": 416
+    "punti": 425
    },
    {
     "pos": 24,
-    "societa": "A.S.D. FOSSAMASTRA",
-    "punti": 391.87
+    "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
+    "punti": 398.5
    },
    {
     "pos": 25,
-    "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
-    "punti": 387.5
+    "societa": "A.S.D. FOSSAMASTRA",
+    "punti": 395.87
    },
    {
     "pos": 26,
     "societa": "ASD VOGATORI TAVERNOLA",
-    "punti": 387
+    "punti": 387.5
    },
    {
     "pos": 27,
@@ -168,13 +168,13 @@
    },
    {
     "pos": 33,
-    "societa": "CANOTTIERI MESTRE A.S.D",
-    "punti": 313.5
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "punti": 329.4
    },
    {
     "pos": 34,
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "punti": 313.4
+    "societa": "CANOTTIERI MESTRE A.S.D",
+    "punti": 313.5
    },
    {
     "pos": 35,
@@ -203,28 +203,28 @@
    },
    {
     "pos": 40,
+    "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
+    "punti": 243
+   },
+   {
+    "pos": 41,
     "societa": "GRUPPO REMIERO DI MEOLO",
     "punti": 240
    },
    {
     "pos": 41,
-    "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
-    "punti": 237
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "punti": 240
    },
    {
-    "pos": 42,
+    "pos": 43,
     "societa": "A.S.D. CANOTTAGGIO PORTO AZZURRO",
     "punti": 232
    },
    {
-    "pos": 42,
+    "pos": 43,
     "societa": "HORTON REMEX ASD",
     "punti": 232
-   },
-   {
-    "pos": 44,
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
-    "punti": 214
    },
    {
     "pos": 45,
@@ -248,33 +248,33 @@
    },
    {
     "pos": 49,
+    "societa": "ASD BORGATA FEZZANO",
+    "punti": 183
+   },
+   {
+    "pos": 50,
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "punti": 178.6
+   },
+   {
+    "pos": 51,
     "societa": "ASD VOGATORI TERMOLI",
     "punti": 178.47
    },
    {
-    "pos": 50,
-    "societa": "ASD BORGATA FEZZANO",
-    "punti": 165
-   },
-   {
-    "pos": 51,
+    "pos": 52,
     "societa": "ASD PALIO DI TARANTO",
     "punti": 164.91
    },
    {
-    "pos": 52,
-    "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
-    "punti": 158
-   },
-   {
     "pos": 53,
     "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
-    "punti": 154.8
+    "punti": 158.4
    },
    {
     "pos": 54,
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "punti": 150.6
+    "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
+    "punti": 158
    },
    {
     "pos": 55,
@@ -288,23 +288,23 @@
    },
    {
     "pos": 57,
+    "societa": "APS POPOLARE MAROLA",
+    "punti": 134.6
+   },
+   {
+    "pos": 58,
     "societa": "POLISPORTIVA VOGATORI TARAS ASD",
     "punti": 134.33
    },
    {
-    "pos": 58,
+    "pos": 59,
     "societa": "A.S.D. DARIO SCHENONE FOCE",
     "punti": 131.67
    },
    {
-    "pos": 59,
+    "pos": 60,
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "punti": 131
-   },
-   {
-    "pos": 60,
-    "societa": "APS POPOLARE MAROLA",
-    "punti": 126.2
    },
    {
     "pos": 61,
@@ -323,13 +323,13 @@
    },
    {
     "pos": 64,
-    "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
-    "punti": 115.2
+    "societa": "ASD S.M.S. IV NOVEMBRE CADIMARE",
+    "punti": 116.6
    },
    {
     "pos": 65,
-    "societa": "ASD S.M.S. IV NOVEMBRE CADIMARE",
-    "punti": 100.6
+    "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
+    "punti": 115.2
    },
    {
     "pos": 66,
@@ -338,28 +338,28 @@
    },
    {
     "pos": 67,
-    "societa": "CENTRO NAUTICO BARDOLINO",
-    "punti": 83
+    "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
+    "punti": 89.8
    },
    {
     "pos": 68,
-    "societa": "LEGA NAVALE ITALIANA LERICI",
-    "punti": 82
+    "societa": "CENTRO NAUTICO BARDOLINO",
+    "punti": 88
    },
    {
     "pos": 69,
-    "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
-    "punti": 81.3
+    "societa": "LEGA NAVALE ITALIANA LERICI",
+    "punti": 84
    },
    {
     "pos": 70,
-    "societa": "LEGA NAVALE ITALIANA SEZIONE ORTONA",
-    "punti": 78
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "punti": 81.4
    },
    {
     "pos": 71,
-    "societa": "ASD BORGATA MARINARA LEGRAZIE",
-    "punti": 77.4
+    "societa": "LEGA NAVALE ITALIANA SEZIONE ORTONA",
+    "punti": 78
    },
    {
     "pos": 72,
@@ -403,33 +403,33 @@
    },
    {
     "pos": 80,
+    "societa": "PRO LOCO SIRMIONE A.S.D.",
+    "punti": 56.8
+   },
+   {
+    "pos": 81,
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "punti": 56
    },
    {
-    "pos": 81,
-    "societa": "PRO LOCO SIRMIONE A.S.D.",
-    "punti": 51.8
+    "pos": 82,
+    "societa": "ASD BORGATA MARINARA SAN TERENZO",
+    "punti": 53.6
    },
    {
-    "pos": 82,
+    "pos": 83,
     "societa": "ASD REMIERA TOSCOLANO MADERNO",
     "punti": 50
    },
    {
-    "pos": 83,
+    "pos": 84,
     "societa": "CANOTTIERI ORBETELLO",
     "punti": 48
    },
    {
-    "pos": 84,
-    "societa": "ASD BORGATA MARINARA SAN TERENZO",
-    "punti": 46
-   },
-   {
     "pos": 85,
     "societa": "ASD BORGATA MARINARA LERICI",
-    "punti": 45.2
+    "punti": 47.2
    },
    {
     "pos": 86,
@@ -549,9 +549,9 @@
   ]
  },
  "atleti": {
-  "titolo": "12_Classifica Atleti 2026 agg 25 ottobre",
-  "url": "https://ficsf.it/wp-content/uploads/2026/11/12_Classifica-Atleti-2026-agg-25-ottobre.pdf",
-  "aggiornamento": "aggiornata al 25 ottobre",
+  "titolo": "13_Classifica Atleti anno 2026",
+  "url": "https://ficsf.it/wp-content/uploads/2026/12/13_Classifica-Atleti-anno-2026-1.pdf",
+  "aggiornamento": "",
   "righe": [
    {
     "pos": 1,
@@ -575,42 +575,42 @@
     "punti": 79.5
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "BELLU ANNA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Allievi Femminile",
     "punti": 72.15
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "CIVITELLA MELISSA",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Allievi Femminile",
     "punti": 70
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "COVELLA GRETA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Allievi Femminile",
     "punti": 69.45
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "ALBERTELLA EVA",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Allievi Femminile",
     "punti": 69.35
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "PAGANO GIORGIA",
     "societa": "A.S.D. CLUB SPORTIVO URANIA",
     "categoria": "Allievi Femminile",
     "punti": 68.45
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "CARPENTIERI AURORA BRUNA",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Allievi Femminile",
@@ -883,42 +883,42 @@
     "punti": 134.3
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "MARMINO ENEA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Allievi Maschile",
     "punti": 110.7
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "MARSON DIEGO",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Allievi Maschile",
     "punti": 84.35
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "MARCHETTI EMANUELE",
     "societa": "G.S.D. CANOTTIERI VOLTRI",
     "categoria": "Allievi Maschile",
     "punti": 84.3
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "ZAMBRA RICCARDO",
     "societa": "A.S.D. CAN. FALCO DELLA RUPE NESSO",
     "categoria": "Allievi Maschile",
     "punti": 80.3
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "MAZZOLI JACOPO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Allievi Maschile",
     "punti": 67.3
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "SERRA BRUNO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Allievi Maschile",
@@ -1282,42 +1282,42 @@
     "punti": 73.85
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "BEZATI AJTEN",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Cadetti Femminile",
     "punti": 70.55
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "CAVAGNERA LUCIA",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Cadetti Femminile",
     "punti": 67.9
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "COLOGNATO FRANCESCA",
     "societa": "CANOTTIERI ISPRA A.S.D.",
     "categoria": "Cadetti Femminile",
     "punti": 63.1
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "CARIDI STEFANIA",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Cadetti Femminile",
     "punti": 60.7
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "BELLICCHI VIOLA",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Cadetti Femminile",
     "punti": 60.45
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "CAPURRO SOFIA",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Cadetti Femminile",
@@ -1541,6 +1541,13 @@
     "punti": 2.85
    },
    {
+    "pos": 41,
+    "nome": "RESTORI MARTINA",
+    "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
+    "categoria": "Cadetti Femminile",
+    "punti": 2.25
+   },
+   {
     "pos": 1,
     "nome": "TACCOGNA EDOARDO",
     "societa": "ASD SPORT CLUB RENESE",
@@ -1562,42 +1569,42 @@
     "punti": 145.5
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "CANNAROZZO LEONARDO",
     "societa": "A.S.D. CLUB SPORTIVO URANIA",
     "categoria": "Cadetti Maschile",
     "punti": 139.95
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "GENINAZZI MIRKO",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Cadetti Maschile",
     "punti": 117.65
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "PERDONCIN RICCARDO",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Cadetti Maschile",
     "punti": 114.1
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "NOBILE FEDERICO",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Cadetti Maschile",
     "punti": 112.05
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "BUFFONI IAN",
     "societa": "A.S.D. CAN. FALCO DELLA RUPE NESSO",
     "categoria": "Cadetti Maschile",
     "punti": 102.85
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "MARMINO DIEGO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Cadetti Maschile",
@@ -2122,42 +2129,42 @@
     "punti": 173.15
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "DAL NEGRO GIOIA",
     "societa": "A.S.D. PLINIO TORNO",
     "categoria": "Ragazzi Femminile",
     "punti": 154.85
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "NORDIALI GIULIA",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Ragazzi Femminile",
     "punti": 140.7
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "RECI SUELA",
     "societa": "S.S.D. CANOTTIERI DE BASTIANI ANGERA",
     "categoria": "Ragazzi Femminile",
     "punti": 127.85
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "MARINO GLORIA",
     "societa": "S.S.D. CANOTTIERI DE BASTIANI ANGERA",
     "categoria": "Ragazzi Femminile",
     "punti": 118.3
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "GINANNESCHI ALICE",
     "societa": "A.S.D. CLUB SPORTIVO URANIA",
     "categoria": "Ragazzi Femminile",
     "punti": 109.5
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "BRAJUHA AZIJA EMMA",
     "societa": "A.S.D. CANOTTIERI AROLO",
     "categoria": "Ragazzi Femminile",
@@ -2396,27 +2403,27 @@
    },
    {
     "pos": 43,
+    "nome": "ISTRATI ADELA",
+    "societa": "APS POPOLARE MAROLA",
+    "categoria": "Ragazzi Femminile",
+    "punti": 9.2
+   },
+   {
+    "pos": 44,
     "nome": "BARBARANI ELISABETTA",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Ragazzi Femminile",
     "punti": 8.85
    },
    {
-    "pos": 44,
+    "pos": 45,
     "nome": "ZANE CLAUDIA",
     "societa": "ASD REMIERA JESOLO",
     "categoria": "Ragazzi Femminile",
     "punti": 7.8
    },
    {
-    "pos": 45,
-    "nome": "ISTRATI ADELA",
-    "societa": "APS POPOLARE MAROLA",
-    "categoria": "Ragazzi Femminile",
-    "punti": 7.2
-   },
-   {
-    "pos": 45,
+    "pos": 46,
     "nome": "MARCONCINI ARIANNA",
     "societa": "SOCIETA CANOTTIERI PONTEDERA ASD",
     "categoria": "Ragazzi Femminile",
@@ -2486,42 +2493,42 @@
     "punti": 187.28
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "MORGANTI CHRISTIAN",
     "societa": "A.S.D. CANOTTIERI STELLA",
     "categoria": "Ragazzi Maschile",
     "punti": 159.55
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "ISOLA SAMUELE",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Ragazzi Maschile",
     "punti": 158.22
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "BUZZI MARCO",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Ragazzi Maschile",
     "punti": 157.55
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "POLLIO MATTIA",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Ragazzi Maschile",
     "punti": 148.15
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "GAZZOLA DAVIDE",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Ragazzi Maschile",
     "punti": 136.35
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "COLLI FILIPPO",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Ragazzi Maschile",
@@ -2935,52 +2942,52 @@
    },
    {
     "pos": 68,
+    "nome": "NERI NICOLA",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Ragazzi Maschile",
+    "punti": 22.12
+   },
+   {
+    "pos": 68,
+    "nome": "NERI LUCA",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Ragazzi Maschile",
+    "punti": 22.12
+   },
+   {
+    "pos": 70,
     "nome": "MOFFA MATTEO",
     "societa": "A.S.D. CANOTTIERI AROLO",
     "categoria": "Ragazzi Maschile",
     "punti": 22.05
    },
    {
-    "pos": 68,
+    "pos": 70,
     "nome": "TAMAGNI LEONARDO",
     "societa": "A.S.D CIRC.VOGA. RIOMARINESI",
     "categoria": "Ragazzi Maschile",
     "punti": 22.05
    },
    {
-    "pos": 68,
+    "pos": 70,
     "nome": "MANCINELLI GIACOMO",
     "societa": "HORTON REMEX ASD",
     "categoria": "Ragazzi Maschile",
     "punti": 22.05
    },
    {
-    "pos": 71,
+    "pos": 73,
     "nome": "GUERRIERI DIEGO",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Ragazzi Maschile",
     "punti": 21.7
    },
    {
-    "pos": 72,
+    "pos": 74,
     "nome": "CASSANDRO PIETRO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Ragazzi Maschile",
     "punti": 20.45
-   },
-   {
-    "pos": 73,
-    "nome": "NERI NICOLA",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Ragazzi Maschile",
-    "punti": 19.27
-   },
-   {
-    "pos": 73,
-    "nome": "NERI LUCA",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Ragazzi Maschile",
-    "punti": 19.27
    },
    {
     "pos": 75,
@@ -3215,83 +3222,83 @@
    },
    {
     "pos": 108,
+    "nome": "MANGINI LUCA",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Ragazzi Maschile",
+    "punti": 6.55
+   },
+   {
+    "pos": 109,
     "nome": "MARRACCINI JACOPO",
     "societa": "ASD SALVIANO",
     "categoria": "Ragazzi Maschile",
     "punti": 6.5
    },
    {
-    "pos": 109,
+    "pos": 110,
     "nome": "CALUZZI EMANUELE",
     "societa": "G.S.D.CANOTTIERI VOLTRI",
     "categoria": "Ragazzi Maschile",
     "punti": 6.35
    },
    {
-    "pos": 110,
+    "pos": 111,
     "nome": "CANTINI FILIPPO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Ragazzi Maschile",
     "punti": 6.3
    },
    {
-    "pos": 111,
+    "pos": 112,
     "nome": "FERUGLIO MATTIA",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Ragazzi Maschile",
     "punti": 6.25
    },
    {
-    "pos": 112,
+    "pos": 113,
+    "nome": "VANELO LAPO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Ragazzi Maschile",
+    "punti": 6.05
+   },
+   {
+    "pos": 113,
+    "nome": "BEVERINI EUGENIO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Ragazzi Maschile",
+    "punti": 6.05
+   },
+   {
+    "pos": 115,
     "nome": "DI FRAIA NICHOLAS",
     "societa": "ASD SALVIANO",
     "categoria": "Ragazzi Maschile",
     "punti": 5.95
    },
    {
-    "pos": 113,
+    "pos": 116,
     "nome": "CANIGLIA UMBERTO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Ragazzi Maschile",
     "punti": 5.45
    },
    {
-    "pos": 114,
+    "pos": 117,
     "nome": "DI LALLO DANTE",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Ragazzi Maschile",
     "punti": 5.25
    },
    {
-    "pos": 115,
-    "nome": "MANGINI LUCA",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Ragazzi Maschile",
-    "punti": 5.12
-   },
-   {
-    "pos": 115,
+    "pos": 118,
     "nome": "BUSATTI BEI CARLO",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Ragazzi Maschile",
     "punti": 5.12
    },
    {
-    "pos": 117,
-    "nome": "VANELO LAPO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Ragazzi Maschile",
-    "punti": 5.1
-   },
-   {
-    "pos": 117,
-    "nome": "BEVERINI EUGENIO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Ragazzi Maschile",
-    "punti": 5.1
-   },
-   {
-    "pos": 117,
+    "pos": 119,
     "nome": "ALBERTELLA JACOPO",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Ragazzi Maschile",
@@ -3299,115 +3306,115 @@
    },
    {
     "pos": 120,
+    "nome": "GUANO DIEGO",
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "categoria": "Ragazzi Maschile",
+    "punti": 5.08
+   },
+   {
+    "pos": 121,
     "nome": "CURCI CARMINE",
     "societa": "ASD SALVIANO",
     "categoria": "Ragazzi Maschile",
     "punti": 4.95
    },
    {
-    "pos": 121,
+    "pos": 122,
     "nome": "DE PASCALE GABRIELE",
     "societa": "SPORTIVA MURCAROLO A.S.D.",
     "categoria": "Ragazzi Maschile",
     "punti": 4.8
    },
    {
-    "pos": 122,
+    "pos": 123,
     "nome": "PIRAS RICCARDO",
     "societa": "S.S.D. CANOTTIERI CORGENO",
     "categoria": "Ragazzi Maschile",
     "punti": 4.75
    },
    {
-    "pos": 123,
+    "pos": 124,
     "nome": "MARINO ALESSIO",
     "societa": "S.S.D. CANOTTIERI DE BASTIANI ANGERA",
     "categoria": "Ragazzi Maschile",
     "punti": 4.6
    },
    {
-    "pos": 123,
-    "nome": "GUANO DIEGO",
-    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "pos": 125,
+    "nome": "PERRONI FRANCESCO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Ragazzi Maschile",
-    "punti": 4.6
+    "punti": 4.53
    },
    {
-    "pos": 125,
+    "pos": 126,
     "nome": "LENZI GABRIELE",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Ragazzi Maschile",
     "punti": 4.5
    },
    {
-    "pos": 125,
+    "pos": 126,
     "nome": "CHEGIA LEONARDO",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Ragazzi Maschile",
     "punti": 4.5
    },
    {
-    "pos": 127,
+    "pos": 128,
     "nome": "PELIZZARI MATTIA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Ragazzi Maschile",
     "punti": 4.47
    },
    {
-    "pos": 128,
+    "pos": 129,
     "nome": "BELLIFEMINE NICHOLAS GAETANO",
     "societa": "ASD VOGATORI MOLFETTA1999",
     "categoria": "Ragazzi Maschile",
     "punti": 4.2
    },
    {
-    "pos": 129,
+    "pos": 130,
+    "nome": "BONATI CRISTIANO",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Ragazzi Maschile",
+    "punti": 3.98
+   },
+   {
+    "pos": 131,
     "nome": "METALIA KEVIN",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Ragazzi Maschile",
     "punti": 3.95
    },
    {
-    "pos": 130,
-    "nome": "PERRONI FRANCESCO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Ragazzi Maschile",
-    "punti": 3.58
-   },
-   {
-    "pos": 131,
+    "pos": 132,
     "nome": "MANISCALCO SIMONE",
     "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
     "categoria": "Ragazzi Maschile",
     "punti": 3.2
    },
    {
-    "pos": 132,
+    "pos": 133,
     "nome": "GUANO GIACOMO",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Ragazzi Maschile",
     "punti": 3.05
    },
    {
-    "pos": 133,
+    "pos": 134,
     "nome": "MARIOTTINI GABRIELE",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Ragazzi Maschile",
     "punti": 2.4
    },
    {
-    "pos": 133,
+    "pos": 134,
     "nome": "FINAMORE GIOVANNI",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Ragazzi Maschile",
     "punti": 2.4
-   },
-   {
-    "pos": 135,
-    "nome": "BONATI CRISTIANO",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Ragazzi Maschile",
-    "punti": 2.08
    },
    {
     "pos": 136,
@@ -3425,41 +3432,55 @@
    },
    {
     "pos": 136,
+    "nome": "LELLI TOMMASO",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Ragazzi Maschile",
+    "punti": 1.43
+   },
+   {
+    "pos": 139,
+    "nome": "GUANO GIACOMO",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Ragazzi Maschile",
+    "punti": 1.43
+   },
+   {
+    "pos": 139,
     "nome": "HUSHI RIDION",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Ragazzi Maschile",
     "punti": 1.4
    },
    {
-    "pos": 139,
+    "pos": 141,
     "nome": "ZEBRI ALBERTO PRIMO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Ragazzi Maschile",
     "punti": 1.4
    },
    {
-    "pos": 140,
+    "pos": 142,
     "nome": "COSTANTINI ALESSANDRO GERAIS",
     "societa": "S.S.D. CANOTTIERI CORGENO",
     "categoria": "Ragazzi Maschile",
     "punti": 1.05
    },
    {
-    "pos": 140,
+    "pos": 142,
     "nome": "PRINA FRANCESCO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Ragazzi Maschile",
     "punti": 1
    },
    {
-    "pos": 140,
+    "pos": 144,
     "nome": "BIAGI MAURIZIO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Ragazzi Maschile",
     "punti": 1
    },
    {
-    "pos": 140,
+    "pos": 144,
     "nome": "BERTOLINI TOMMASO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Ragazzi Maschile",
@@ -3473,49 +3494,63 @@
     "punti": 1
    },
    {
-    "pos": 145,
+    "pos": 147,
     "nome": "ORIO CARLO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Ragazzi Maschile",
     "punti": 0.53
    },
    {
-    "pos": 145,
+    "pos": 147,
     "nome": "CANE PIETRO",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Ragazzi Maschile",
     "punti": 0.53
    },
    {
-    "pos": 145,
+    "pos": 147,
     "nome": "RINALDI CRISTIANO",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Ragazzi Maschile",
     "punti": 0.53
    },
    {
-    "pos": 145,
+    "pos": 147,
     "nome": "TRENTAROSSI NEVIO",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Ragazzi Maschile",
     "punti": 0.53
    },
    {
-    "pos": 149,
+    "pos": 151,
     "nome": "BALDACCINI DIEGO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Ragazzi Maschile",
     "punti": 0.5
    },
    {
-    "pos": 145,
+    "pos": 151,
     "nome": "BALESTRI DIEGO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Ragazzi Maschile",
     "punti": 0.5
    },
    {
-    "pos": 151,
+    "pos": 153,
+    "nome": "FRUNZO FRANCESCO",
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "categoria": "Ragazzi Maschile",
+    "punti": 0.47
+   },
+   {
+    "pos": 153,
+    "nome": "ZIGNEGO MATTEO",
+    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
+    "categoria": "Ragazzi Maschile",
+    "punti": 0.47
+   },
+   {
+    "pos": 155,
     "nome": "MACERA MASCITELLI FRANCESCO",
     "societa": "ASD SALVIANO",
     "categoria": "Ragazzi Maschile",
@@ -3543,42 +3578,42 @@
     "punti": 116.95
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "MORANDI AURORA",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Juniores Femminile",
     "punti": 112.1
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "CAVAGNERA SOFIA",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Juniores Femminile",
     "punti": 106.7
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "CANEVA CATERINA",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Juniores Femminile",
     "punti": 82.25
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "LANDONE MARTINA",
     "societa": "A.S.D. CANOTTIERI OSTENO",
     "categoria": "Juniores Femminile",
     "punti": 81.4
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "SPOLAOR GIULIA",
     "societa": "ASSOCIAZIONE CANOTTIERI GIUDECCA",
     "categoria": "Juniores Femminile",
     "punti": 78.5
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "PONTI GIORGIA",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Juniores Femminile",
@@ -3736,21 +3771,21 @@
     "nome": "MARCANTONI CAROLINA",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Juniores Femminile",
-    "punti": 9.4
+    "punti": 11.4
    },
    {
     "pos": 31,
     "nome": "MARCANTONI ALICE",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Juniores Femminile",
-    "punti": 9.4
+    "punti": 11.4
    },
    {
     "pos": 31,
     "nome": "SECONDI RITA",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Juniores Femminile",
-    "punti": 9.4
+    "punti": 11.4
    },
    {
     "pos": 34,
@@ -3880,90 +3915,104 @@
    },
    {
     "pos": 52,
+    "nome": "CASTELLANO GAIA",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Juniores Femminile",
+    "punti": 4.5
+   },
+   {
+    "pos": 53,
     "nome": "CANEVA MARIE",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Juniores Femminile",
     "punti": 4.2
    },
    {
-    "pos": 53,
+    "pos": 54,
     "nome": "DE CESARE ELISA",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Juniores Femminile",
     "punti": 3.62
    },
    {
-    "pos": 54,
+    "pos": 55,
     "nome": "IANNICELLI ANGELINA",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Juniores Femminile",
     "punti": 3.2
    },
    {
-    "pos": 54,
+    "pos": 55,
     "nome": "CRASTO DESIREE",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Juniores Femminile",
     "punti": 3.2
    },
    {
-    "pos": 56,
+    "pos": 57,
     "nome": "GRAGNANI VANESSA",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Femminile",
     "punti": 3
    },
    {
-    "pos": 56,
+    "pos": 57,
     "nome": "BRACCINI ANGELICA",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Femminile",
     "punti": 3
    },
    {
-    "pos": 58,
+    "pos": 59,
     "nome": "BARILE CECILIA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Juniores Femminile",
     "punti": 2.4
    },
    {
-    "pos": 59,
+    "pos": 60,
+    "nome": "COCCHI EVA",
+    "societa": "BORGATA MARINARA SAN TERENZO",
+    "categoria": "Juniores Femminile",
+    "punti": 1.5
+   },
+   {
+    "pos": 61,
     "nome": "COCCHI EVA",
     "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Juniores Femminile",
     "punti": 1.18
    },
    {
-    "pos": 60,
+    "pos": 62,
     "nome": "DE CESARE ELISA",
     "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
     "categoria": "Juniores Femminile",
     "punti": 1.13
    },
    {
-    "pos": 61,
+    "pos": 63,
     "nome": "LEMMI MARTINA",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Femminile",
     "punti": 0.9
    },
    {
-    "pos": 62,
+    "pos": 64,
     "nome": "CHIAPPINI MARTA",
     "societa": "B.M.CANALETTO G.GAROZZO ASD",
     "categoria": "Juniores Femminile",
     "punti": 0.5
    },
    {
-    "pos": 63,
+    "pos": 65,
     "nome": "RAMELLA ARIANNA",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Juniores Femminile",
     "punti": 0
    },
    {
-    "pos": 63,
+    "pos": 65,
     "nome": "LAULETTA ALICE",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Juniores Femminile",
@@ -3991,42 +4040,42 @@
     "punti": 150.5
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "CACCIACARNE FEDERICO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Juniores Maschile",
     "punti": 143.45
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "ALBANO GIULIO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Juniores Maschile",
     "punti": 130.75
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "VANIN CHRISTIAN MARCO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Juniores Maschile",
     "punti": 117.9
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "FERRANTE ALESSIO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Juniores Maschile",
     "punti": 110.1
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "FRIGO MARCO",
     "societa": "A.S.D. CANOTTIERI AROLO",
     "categoria": "Juniores Maschile",
     "punti": 104.7
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "MARCHI JONA",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Juniores Maschile",
@@ -4244,84 +4293,84 @@
    },
    {
     "pos": 40,
+    "nome": "CASTELLANO NICOLA",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Juniores Maschile",
+    "punti": 31.48
+   },
+   {
+    "pos": 41,
+    "nome": "MAMMI CHRISTOPHER SILAS",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Juniores Maschile",
+    "punti": 30.82
+   },
+   {
+    "pos": 42,
     "nome": "RICCO LEONARDO",
     "societa": "B.M.CANALETTO G.GAROZZO ASD",
     "categoria": "Juniores Maschile",
     "punti": 30.45
    },
    {
-    "pos": 40,
+    "pos": 42,
     "nome": "MOGGIA ALFONSO ALBERTO",
     "societa": "B.M.CANALETTO G.GAROZZO ASD",
     "categoria": "Juniores Maschile",
     "punti": 30.45
    },
    {
-    "pos": 42,
+    "pos": 44,
     "nome": "MICHIELAN SEBASTIANO",
     "societa": "CANOTTIERI MESTRE A.S.D",
     "categoria": "Juniores Maschile",
     "punti": 30.3
    },
    {
-    "pos": 43,
+    "pos": 45,
     "nome": "GRAMATICA MATTIA",
     "societa": "A.S.D. CANOTTIERI STELLA",
     "categoria": "Juniores Maschile",
     "punti": 29.95
    },
    {
-    "pos": 44,
+    "pos": 46,
+    "nome": "MENCHELLI MARIO",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Juniores Maschile",
+    "punti": 28.85
+   },
+   {
+    "pos": 47,
     "nome": "COSTANTINI LUCA",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Juniores Maschile",
     "punti": 28.75
    },
    {
-    "pos": 45,
+    "pos": 48,
     "nome": "CAPRI DAVIDE",
     "societa": "B.M.CANALETTO G.GAROZZO ASD",
     "categoria": "Juniores Maschile",
     "punti": 28.35
    },
    {
-    "pos": 45,
+    "pos": 48,
     "nome": "QUARINTO MANUEL",
     "societa": "B.M.CANALETTO G.GAROZZO ASD",
     "categoria": "Juniores Maschile",
     "punti": 28.35
    },
    {
-    "pos": 47,
-    "nome": "MAMMI CHRISTOPHER SILAS",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Juniores Maschile",
-    "punti": 27.52
-   },
-   {
-    "pos": 48,
-    "nome": "MENCHELLI MARIO",
-    "societa": "ASD BORGATA FEZZANO",
-    "categoria": "Juniores Maschile",
-    "punti": 27.2
-   },
-   {
-    "pos": 48,
+    "pos": 50,
     "nome": "BIANCHI NICOLÒ",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Juniores Maschile",
     "punti": 27.2
    },
    {
-    "pos": 48,
+    "pos": 50,
     "nome": "BOCCHETTI FRANCESCO",
-    "societa": "ASD BORGATA FEZZANO",
-    "categoria": "Juniores Maschile",
-    "punti": 27.2
-   },
-   {
-    "pos": 48,
-    "nome": "CASTELLANO NICOLA",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Juniores Maschile",
     "punti": 27.2
@@ -4335,35 +4384,35 @@
    },
    {
     "pos": 53,
+    "nome": "FABBRI DANIEL",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Juniores Maschile",
+    "punti": 26.68
+   },
+   {
+    "pos": 53,
+    "nome": "GIANCONE MARIO",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Juniores Maschile",
+    "punti": 26.68
+   },
+   {
+    "pos": 55,
     "nome": "MANCINELLI ASCANIO",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 25.35
    },
    {
-    "pos": 54,
+    "pos": 56,
     "nome": "RUFOLO ALESSANDRO",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Juniores Maschile",
     "punti": 24.77
    },
    {
-    "pos": 54,
-    "nome": "FABBRI DANIEL",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Juniores Maschile",
-    "punti": 24.77
-   },
-   {
-    "pos": 54,
+    "pos": 56,
     "nome": "TESONE DIEGO",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Juniores Maschile",
-    "punti": 24.77
-   },
-   {
-    "pos": 54,
-    "nome": "GIANCONE MARIO",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Juniores Maschile",
     "punti": 24.77
@@ -4401,7 +4450,7 @@
     "nome": "FORTINI MATTIA",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Juniores Maschile",
-    "punti": 21.98
+    "punti": 22.52
    },
    {
     "pos": 63,
@@ -4559,50 +4608,50 @@
    },
    {
     "pos": 85,
+    "nome": "MAGGIANI DAVIDE",
+    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
+    "categoria": "Juniores Maschile",
+    "punti": 12.35
+   },
+   {
+    "pos": 86,
     "nome": "OGBEIDE JOSHUA",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Juniores Maschile",
     "punti": 12.2
    },
    {
-    "pos": 86,
+    "pos": 87,
     "nome": "GARDUMI NICOLA",
     "societa": "ASD REMIERA TOSCOLANO MADERNO",
     "categoria": "Juniores Maschile",
     "punti": 12.1
    },
    {
-    "pos": 87,
+    "pos": 88,
     "nome": "DE MARIA LORENZO",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Juniores Maschile",
     "punti": 12
    },
    {
-    "pos": 88,
+    "pos": 89,
     "nome": "BENAZZO ANDREA",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Juniores Maschile",
     "punti": 11.85
    },
    {
-    "pos": 89,
+    "pos": 90,
     "nome": "ROSAN GABRIELE",
     "societa": "ASSOCIAZIONE CANOTTIERI GIUDECCA",
     "categoria": "Juniores Maschile",
     "punti": 11.8
    },
    {
-    "pos": 89,
+    "pos": 90,
     "nome": "BONACIN NICOLÒ",
     "societa": "ASSOCIAZIONE CANOTTIERI GIUDECCA",
-    "categoria": "Juniores Maschile",
-    "punti": 11.8
-   },
-   {
-    "pos": 89,
-    "nome": "MAGGIANI DAVIDE",
-    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
     "categoria": "Juniores Maschile",
     "punti": 11.8
    },
@@ -4720,594 +4769,657 @@
    },
    {
     "pos": 108,
+    "nome": "DI CARO GABRIELE",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Juniores Maschile",
+    "punti": 7.55
+   },
+   {
+    "pos": 109,
     "nome": "SABATINI ENRICO",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Juniores Maschile",
     "punti": 7.5
    },
    {
-    "pos": 109,
+    "pos": 110,
     "nome": "BIRINDELLI TOMMASO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 109,
+    "pos": 110,
     "nome": "MOHAMED GIORGIO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 111,
+    "pos": 112,
     "nome": "BRILLANTE PAOLO",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Juniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 111,
+    "pos": 112,
     "nome": "CARRARA FRANCESCO",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Juniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 111,
+    "pos": 112,
     "nome": "MARTINELLI NICOLA",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Juniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 111,
+    "pos": 112,
     "nome": "MARINI DANIELE",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Juniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 115,
+    "pos": 116,
     "nome": "CARLESI ANTONIO",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Juniores Maschile",
     "punti": 6.97
    },
    {
-    "pos": 116,
+    "pos": 117,
     "nome": "MORANDI SAMUELE",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Juniores Maschile",
     "punti": 6.8
    },
    {
-    "pos": 117,
+    "pos": 118,
     "nome": "GIUSTI MANUEL",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 117,
+    "pos": 118,
     "nome": "TRINCA FRANCESCO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 117,
+    "pos": 118,
     "nome": "LUSCHI LUCA",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 120,
+    "pos": 121,
     "nome": "CHIRICI MIRKO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.45
    },
    {
-    "pos": 120,
+    "pos": 121,
     "nome": "OMMA FRANCESCO",
     "societa": "POLISPORTIVA VOGATORI TARAS ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.45
    },
    {
-    "pos": 122,
+    "pos": 123,
     "nome": "VOLPI SIRIO",
     "societa": "NAUTICA VENEZIA ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.38
    },
    {
-    "pos": 123,
+    "pos": 124,
     "nome": "CANESSA JACOPO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.3
    },
    {
-    "pos": 123,
+    "pos": 124,
     "nome": "CABIBBO AYRTON SEBASTIAN",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.3
    },
    {
-    "pos": 123,
+    "pos": 124,
     "nome": "RUM RAUL",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.3
    },
    {
-    "pos": 123,
+    "pos": 124,
     "nome": "ZAMPETTI GIORGIO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Juniores Maschile",
     "punti": 6.3
    },
    {
-    "pos": 127,
+    "pos": 128,
     "nome": "CECCHI RICCARDO",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Juniores Maschile",
     "punti": 6.17
    },
    {
-    "pos": 128,
+    "pos": 129,
+    "nome": "FONZI FRANCESCO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Juniores Maschile",
+    "punti": 6.05
+   },
+   {
+    "pos": 130,
     "nome": "MARTINO LEONARDO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 5.97
    },
    {
-    "pos": 129,
-    "nome": "DI CARO GABRIELE",
-    "societa": "A.S.D. FOSSAMASTRA",
+    "pos": 130,
+    "nome": "BALLERINI MATTIA",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
     "categoria": "Juniores Maschile",
-    "punti": 5.65
+    "punti": 5.97
    },
    {
     "pos": 130,
+    "nome": "LEONARDINI BRANDO",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Juniores Maschile",
+    "punti": 5.97
+   },
+   {
+    "pos": 133,
     "nome": "CAPPELLI LORENZO",
     "societa": "ASD CANNERO SPORTIVA",
     "categoria": "Juniores Maschile",
     "punti": 5.55
    },
    {
-    "pos": 131,
+    "pos": 134,
     "nome": "PRUNETTI CRISTIANO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 5.47
    },
    {
-    "pos": 132,
+    "pos": 135,
     "nome": "MARCHESINI NIKO",
     "societa": "ASD SALVIANO",
     "categoria": "Juniores Maschile",
     "punti": 5.25
    },
    {
-    "pos": 132,
+    "pos": 135,
     "nome": "SIGNORINI ALESSANDRO",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Juniores Maschile",
     "punti": 5.25
    },
    {
-    "pos": 134,
+    "pos": 137,
     "nome": "MOROTTI GIORGIO",
     "societa": "ASD SALVIANO",
     "categoria": "Juniores Maschile",
     "punti": 5.15
    },
    {
-    "pos": 135,
-    "nome": "FONZI FRANCESCO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Juniores Maschile",
-    "punti": 5.1
-   },
-   {
-    "pos": 136,
-    "nome": "DE LORENZI OMAR",
-    "societa": "A.S.D. REMIERA I LAGHEE",
-    "categoria": "Juniores Maschile",
-    "punti": 4.95
-   },
-   {
-    "pos": 137,
-    "nome": "AVANTAGGIATO JOSUE",
-    "societa": "ASD BORGO CAPPUCCINI",
-    "categoria": "Juniores Maschile",
-    "punti": 4.67
-   },
-   {
     "pos": 138,
     "nome": "DORGIA GIACOMO",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Juniores Maschile",
-    "punti": 4.6
+    "punti": 5.08
    },
    {
     "pos": 138,
     "nome": "MARENGO EDOARDO",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Juniores Maschile",
-    "punti": 4.6
+    "punti": 5.08
    },
    {
     "pos": 140,
+    "nome": "DE LORENZI OMAR",
+    "societa": "A.S.D. REMIERA I LAGHEE",
+    "categoria": "Juniores Maschile",
+    "punti": 4.95
+   },
+   {
+    "pos": 141,
+    "nome": "AVANTAGGIATO JOSUE",
+    "societa": "ASD BORGO CAPPUCCINI",
+    "categoria": "Juniores Maschile",
+    "punti": 4.67
+   },
+   {
+    "pos": 142,
     "nome": "BENEDETTI DIEGO",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Juniores Maschile",
     "punti": 4.5
    },
    {
-    "pos": 141,
+    "pos": 143,
     "nome": "GIAROLA GABRIELE GIUSEPPE",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.47
    },
    {
-    "pos": 142,
+    "pos": 144,
     "nome": "LEMMI MATTEO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Juniores Maschile",
     "punti": 4.42
    },
    {
-    "pos": 143,
+    "pos": 145,
     "nome": "BONARDO REQUEIJO",
     "societa": "A.S.D. PLINIO TORNO",
     "categoria": "Juniores Maschile",
     "punti": 4.4
    },
    {
-    "pos": 144,
+    "pos": 146,
+    "nome": "QUARINTO MANUEL",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Juniores Maschile",
+    "punti": 4.28
+   },
+   {
+    "pos": 146,
+    "nome": "LEGGE LEONARDO",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Juniores Maschile",
+    "punti": 4.28
+   },
+   {
+    "pos": 146,
+    "nome": "CAPRI DAVIDE",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Juniores Maschile",
+    "punti": 4.28
+   },
+   {
+    "pos": 149,
     "nome": "PARIS ALBERTO",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Juniores Maschile",
     "punti": 4.25
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "DE SENA GIACOMO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "NAPOLEONE ROBERTO",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "CAPISTA NICOLA STEFAN",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "ALBERTIN JACOPO",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "ALBARANI ANDREA",
     "societa": "CUS BARI ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "DE SANTIS BRUNO ANDREA",
     "societa": "CUS BARI ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 145,
+    "pos": 150,
     "nome": "MARTIRADONNA UMBERTO",
     "societa": "CUS BARI ASD",
     "categoria": "Juniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 152,
+    "pos": 157,
     "nome": "METALIA OLEO",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Juniores Maschile",
     "punti": 3.95
    },
    {
-    "pos": 152,
+    "pos": 157,
     "nome": "SATKA DANIEL",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Juniores Maschile",
     "punti": 3.95
    },
    {
-    "pos": 154,
+    "pos": 159,
+    "nome": "TRUFFELLO LORENZO",
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "categoria": "Juniores Maschile",
+    "punti": 3.67
+   },
+   {
+    "pos": 160,
     "nome": "CARDOLETTI SAMUELE",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 154,
+    "pos": 160,
     "nome": "GIRALDO LUCA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 154,
+    "pos": 160,
     "nome": "DI LERNIA TOMMASO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 154,
+    "pos": 160,
     "nome": "GIACOPAZZI OMAR",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 158,
+    "pos": 164,
     "nome": "SCONTRINO EDOARDO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Juniores Maschile",
     "punti": 3.35
    },
    {
-    "pos": 158,
+    "pos": 164,
     "nome": "DI NASSO CRISTIANO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Juniores Maschile",
     "punti": 3.35
    },
    {
-    "pos": 158,
+    "pos": 164,
     "nome": "LEPRI LEONARDO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Juniores Maschile",
     "punti": 3.35
    },
    {
-    "pos": 158,
+    "pos": 164,
     "nome": "BALLERI LEONARDO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Juniores Maschile",
     "punti": 3.35
    },
    {
-    "pos": 162,
+    "pos": 164,
     "nome": "BAGLINI DANIEL",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Juniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 162,
+    "pos": 164,
     "nome": "BORLENGHI CESARE",
     "societa": "SOCIETA CANOTTIERI PONTEDERA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 162,
+    "pos": 170,
     "nome": "SOSTEGNI LEONARDO",
     "societa": "SOCIETA CANOTTIERI PONTEDERA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 165,
-    "nome": "BALLERINI MATTIA",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Juniores Maschile",
-    "punti": 3.12
-   },
-   {
-    "pos": 165,
-    "nome": "LEONARDINI BRANDO",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Juniores Maschile",
-    "punti": 3.12
-   },
-   {
-    "pos": 165,
-    "nome": "TRUFFELLO LORENZO",
-    "societa": "ASD BORGATA MARINARA LEGRAZIE",
-    "categoria": "Juniores Maschile",
-    "punti": 3.12
-   },
-   {
-    "pos": 168,
+    "pos": 171,
     "nome": "FAZZARI MATTEO",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Juniores Maschile",
     "punti": 3.05
    },
    {
-    "pos": 169,
+    "pos": 172,
     "nome": "CAMPANI DANIEL",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 3
    },
    {
-    "pos": 170,
+    "pos": 173,
     "nome": "RUSSO LORENZO",
     "societa": "NAUTICA VENEZIA ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.7
    },
    {
-    "pos": 171,
+    "pos": 174,
     "nome": "RUOCCO GIOVANNI",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 171,
+    "pos": 174,
     "nome": "LYSIAK PATRYK",
     "societa": "CANOTTIERI SAN FRANCESCO PISA",
     "categoria": "Juniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 171,
+    "pos": 174,
     "nome": "SANTAERA EMANUELE",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 171,
+    "pos": 174,
     "nome": "GELATTI FRANCESCO",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 171,
+    "pos": 174,
     "nome": "TARTARO EMANUELE",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 176,
+    "pos": 179,
     "nome": "CALDARONE JACOPO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Juniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 177,
+    "pos": 180,
     "nome": "CERULLI LEONARDO",
     "societa": "RIONE CROCE A.S.D.",
     "categoria": "Juniores Maschile",
     "punti": 1.6
    },
    {
-    "pos": 177,
+    "pos": 180,
     "nome": "ROSI MICHELE",
     "societa": "RIONE CROCE A.S.D.",
     "categoria": "Juniores Maschile",
     "punti": 1.6
    },
    {
-    "pos": 179,
+    "pos": 182,
     "nome": "ROSSI FILIPPO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Juniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 180,
+    "pos": 183,
+    "nome": "GHIRONI EDOARDO",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Juniores Maschile",
+    "punti": 1.43
+   },
+   {
+    "pos": 184,
     "nome": "BAUSANI GIULIO",
     "societa": "RIONE PILARELLA A.S.D.",
     "categoria": "Juniores Maschile",
     "punti": 1.2
    },
    {
-    "pos": 181,
+    "pos": 185,
     "nome": "CAPPAGLI JACOPO",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Juniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 181,
+    "pos": 185,
     "nome": "SCHIRINZI ROMEO",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Juniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 181,
+    "pos": 185,
     "nome": "PAGLIONE FEDERICO",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 181,
+    "pos": 185,
     "nome": "DI NARDO MATTIA",
     "societa": "HORTON REMEX ASD",
     "categoria": "Juniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 181,
+    "pos": 185,
     "nome": "SCALI ALBERTO",
     "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Juniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 186,
+    "pos": 190,
     "nome": "SULIGOJ PIETRO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 1
    },
    {
-    "pos": 186,
+    "pos": 190,
     "nome": "QUERCIOLI FRANCESCO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 1
    },
    {
-    "pos": 188,
+    "pos": 192,
+    "nome": "RICCO LEONARDO",
+    "societa": "ASD BORGATA MARINARA LERICI",
+    "categoria": "Juniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 192,
+    "nome": "TESONE DIEGO",
+    "societa": "ASD BORGATA MARINARA LERICI",
+    "categoria": "Juniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 194,
     "nome": "MAGGIOLO FABIO",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Juniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 188,
+    "pos": 194,
     "nome": "ANNUNZIATA GIORGIO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 188,
+    "pos": 194,
     "nome": "LANGELLA GABRIELE",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Juniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 191,
+    "pos": 197,
     "nome": "PISTONE NATAN",
     "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Juniores Maschile",
     "punti": 0.47
    },
    {
-    "pos": 192,
+    "pos": 197,
+    "nome": "DADO VITO SAMUELE",
+    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
+    "categoria": "Juniores Maschile",
+    "punti": 0.47
+   },
+   {
+    "pos": 197,
+    "nome": "DI PERSIO MATTEO",
+    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
+    "categoria": "Juniores Maschile",
+    "punti": 0.47
+   },
+   {
+    "pos": 197,
+    "nome": "TUDISCO MATTIA",
+    "societa": "A.S.D.BORGATA MARINARA LA SPEZIA CENTRO",
+    "categoria": "Juniores Maschile",
+    "punti": 0.47
+   },
+   {
+    "pos": 201,
     "nome": "CENZUALES ROMEO",
     "societa": "A.S.D. DARIO SCHENONE FOCE",
     "categoria": "Juniores Maschile",
@@ -5335,42 +5447,42 @@
     "punti": 98.4
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "BORSETTO SARA",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Seniores Femminile",
     "punti": 96.95
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "FAGGIONI GIULIA",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Seniores Femminile",
     "punti": 96.95
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "STELLA GIORGIA",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Seniores Femminile",
     "punti": 96.95
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "FANFANI MARTINA",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Femminile",
     "punti": 94.65
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "BAVAZZANO ILARIA",
     "societa": "A.S.D. CLUB SPORTIVO URANIA",
     "categoria": "Seniores Femminile",
     "punti": 88.2
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "ALMANSI ELENA",
     "societa": "REMIERA CANOTTIERI CANNAREGIO A.S.D.",
     "categoria": "Seniores Femminile",
@@ -5672,24 +5784,24 @@
    },
    {
     "pos": 52,
+    "nome": "PALMERINI MICHELLE",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Femminile",
+    "punti": 33.52
+   },
+   {
+    "pos": 53,
     "nome": "BRIZ ELENA",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Femminile",
     "punti": 33.38
    },
    {
-    "pos": 52,
+    "pos": 53,
     "nome": "AMORUSO ARIANNA",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Femminile",
     "punti": 33.38
-   },
-   {
-    "pos": 54,
-    "nome": "PALMERINI MICHELLE",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Seniores Femminile",
-    "punti": 32.52
    },
    {
     "pos": 55,
@@ -5755,151 +5867,151 @@
     "punti": 28.7
    },
    {
-    "pos": 64,
+    "pos": 63,
+    "nome": "CHELLI VALENTINA",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 28.7
+   },
+   {
+    "pos": 63,
+    "nome": "RUFFINI ASIA",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 28.7
+   },
+   {
+    "pos": 66,
     "nome": "MAZZUREGA GRETA",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Femminile",
     "punti": 28.6
    },
    {
-    "pos": 64,
+    "pos": 66,
     "nome": "MARCUCCI DEBORA",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Femminile",
     "punti": 28.6
    },
    {
-    "pos": 66,
+    "pos": 68,
     "nome": "FIORAVANTI VIOLA",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Femminile",
     "punti": 28.45
    },
    {
-    "pos": 67,
+    "pos": 69,
     "nome": "PILERI CHIARA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 28.2
    },
    {
-    "pos": 67,
+    "pos": 69,
     "nome": "SPINETTI GRETA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 28.2
    },
    {
-    "pos": 67,
+    "pos": 69,
     "nome": "PAGANO ROSSELLA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 28.2
    },
    {
-    "pos": 70,
+    "pos": 72,
     "nome": "VETTA ANTONIETTA",
     "societa": "ASSOCIAZIONE REMIERA VASTESE",
     "categoria": "Seniores Femminile",
     "punti": 27.7
    },
    {
-    "pos": 71,
+    "pos": 73,
     "nome": "PIPPA FEDERICA",
     "societa": "CENTRO NAUTICO BARDOLINO",
     "categoria": "Seniores Femminile",
     "punti": 27.65
    },
    {
-    "pos": 72,
+    "pos": 74,
     "nome": "SANCHINI MARIANNA",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Femminile",
     "punti": 27.55
    },
    {
-    "pos": 73,
+    "pos": 75,
+    "nome": "SPRINGOLO ALESSIA",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 27.52
+   },
+   {
+    "pos": 76,
+    "nome": "FAGGIONI GINEVRA",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Femminile",
+    "punti": 26.32
+   },
+   {
+    "pos": 77,
     "nome": "MARMEGGI CARLOTTA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 25.5
    },
    {
-    "pos": 74,
-    "nome": "FAGGIONI GINEVRA",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Seniores Femminile",
-    "punti": 25.32
-   },
-   {
-    "pos": 75,
+    "pos": 78,
     "nome": "MENDOZA ALVAREZ MONICA SUYEN",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Femminile",
     "punti": 25.1
    },
    {
-    "pos": 76,
+    "pos": 79,
     "nome": "PORCELLI SONIA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 24.65
    },
    {
-    "pos": 77,
+    "pos": 80,
     "nome": "TERZINO LORENZA",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Femminile",
     "punti": 24.4
    },
    {
-    "pos": 77,
+    "pos": 80,
     "nome": "CAPBATUT DIANA",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Femminile",
     "punti": 24.4
    },
    {
-    "pos": 77,
+    "pos": 80,
     "nome": "PIU CATERINA",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Seniores Femminile",
     "punti": 24.4
    },
    {
-    "pos": 80,
+    "pos": 83,
     "nome": "CIANI MARTA",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Femminile",
     "punti": 24.35
    },
    {
-    "pos": 80,
+    "pos": 83,
     "nome": "BOTTACCI GIUDITTA",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Femminile",
     "punti": 24.35
-   },
-   {
-    "pos": 82,
-    "nome": "CHELLI VALENTINA",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 24.2
-   },
-   {
-    "pos": 82,
-    "nome": "RUFFINI ASIA",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 24.2
-   },
-   {
-    "pos": 84,
-    "nome": "SPRINGOLO ALESSIA",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 23.02
    },
    {
     "pos": 85,
@@ -5938,73 +6050,73 @@
    },
    {
     "pos": 90,
+    "nome": "OLMI ALICE",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 20.27
+   },
+   {
+    "pos": 90,
+    "nome": "PAGLIARI VITTORIA",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 20.27
+   },
+   {
+    "pos": 92,
+    "nome": "CHIAPPINI MARTA",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 19.77
+   },
+   {
+    "pos": 92,
+    "nome": "DE ANGELIS SARAH",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 19.77
+   },
+   {
+    "pos": 94,
     "nome": "DELL'ERA VIVIANA",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Femminile",
     "punti": 19.07
    },
    {
-    "pos": 90,
+    "pos": 94,
     "nome": "MUTTI MARTINA",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Femminile",
     "punti": 19.07
    },
    {
-    "pos": 92,
+    "pos": 96,
     "nome": "BULGHERONI GRETA",
     "societa": "S.S.D. CANOTTIERI DE BASTIANI ANGERA",
     "categoria": "Seniores Femminile",
     "punti": 18.4
    },
    {
-    "pos": 93,
+    "pos": 97,
     "nome": "CAPORAL MARY JANE",
     "societa": "GRUPPO REMIERO DI MEOLO",
     "categoria": "Seniores Femminile",
     "punti": 17.75
    },
    {
-    "pos": 94,
+    "pos": 98,
     "nome": "LORI BEATRICE",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Seniores Femminile",
     "punti": 17.65
    },
    {
-    "pos": 95,
+    "pos": 99,
     "nome": "BLOEMEN GWENDOLYN",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Femminile",
     "punti": 17.45
-   },
-   {
-    "pos": 96,
-    "nome": "OLMI ALICE",
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 17.27
-   },
-   {
-    "pos": 96,
-    "nome": "PAGLIARI VITTORIA",
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 17.27
-   },
-   {
-    "pos": 98,
-    "nome": "CHIAPPINI MARTA",
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 16.77
-   },
-   {
-    "pos": 98,
-    "nome": "DE ANGELIS SARAH",
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
-    "categoria": "Seniores Femminile",
-    "punti": 16.77
    },
    {
     "pos": 100,
@@ -6449,153 +6561,153 @@
    },
    {
     "pos": 163,
+    "nome": "DESTRI ADA",
+    "societa": "BORGATA MARINARA SAN TERENZO",
+    "categoria": "Seniores Femminile",
+    "punti": 6.83
+   },
+   {
+    "pos": 164,
     "nome": "D'ARRO' IDA",
     "societa": "A.S.D. VOGATORI CITTA DI TARANTO",
     "categoria": "Seniores Femminile",
     "punti": 6.65
    },
    {
-    "pos": 164,
+    "pos": 165,
     "nome": "MASTALLI SABRINA",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Femminile",
     "punti": 6.22
    },
    {
-    "pos": 165,
+    "pos": 166,
     "nome": "MADDALO ELENA",
     "societa": "A.S.D. ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Femminile",
     "punti": 6.2
    },
    {
-    "pos": 165,
+    "pos": 166,
     "nome": "BALLERO ANNA",
     "societa": "A.S.D. ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Femminile",
     "punti": 6.2
    },
    {
-    "pos": 165,
+    "pos": 166,
     "nome": "FRONZA CHIARA",
     "societa": "A.S.D. ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Femminile",
     "punti": 6.2
    },
    {
-    "pos": 165,
+    "pos": 166,
     "nome": "VALBUENA FARETRA CAROL VIRGINIA",
     "societa": "A.S.D. ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Femminile",
     "punti": 6.2
    },
    {
-    "pos": 169,
+    "pos": 170,
     "nome": "D'ALESSANDRO FRANCESCA",
     "societa": "ASD CANOTTIERI ORTONA",
     "categoria": "Seniores Femminile",
     "punti": 6.15
    },
    {
-    "pos": 170,
+    "pos": 171,
     "nome": "BERNINI GIULIA",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Femminile",
     "punti": 5.95
    },
    {
-    "pos": 171,
+    "pos": 172,
     "nome": "TOGNETTI CATERINA",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Seniores Femminile",
     "punti": 5.88
    },
    {
-    "pos": 171,
+    "pos": 172,
     "nome": "BONATI ELENA",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Seniores Femminile",
     "punti": 5.88
    },
    {
-    "pos": 171,
+    "pos": 172,
     "nome": "CAVALLO GIADA",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Femminile",
     "punti": 5.88
    },
    {
-    "pos": 171,
+    "pos": 172,
     "nome": "RATTI ELENA",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Femminile",
     "punti": 5.88
    },
    {
-    "pos": 175,
+    "pos": 176,
     "nome": "GANDOLA DEBORA",
     "societa": "A.S.D. CAN.FALCO DELLA RUPE NESSO",
     "categoria": "Seniores Femminile",
     "punti": 5.85
    },
    {
-    "pos": 176,
+    "pos": 177,
     "nome": "GIANNINI RACHELE",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Femminile",
     "punti": 5.8
    },
    {
-    "pos": 176,
+    "pos": 177,
     "nome": "GALANO ALESSIA",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Femminile",
     "punti": 5.8
    },
    {
-    "pos": 178,
+    "pos": 179,
     "nome": "D'AURIZIO LUISA",
     "societa": "ASD CANOTTIERI ORTONA",
     "categoria": "Seniores Femminile",
     "punti": 5.55
    },
    {
-    "pos": 179,
+    "pos": 180,
     "nome": "PIANTA FEDERICA",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Femminile",
     "punti": 5.4
    },
    {
-    "pos": 180,
+    "pos": 181,
     "nome": "ZUIN VANESSA",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Femminile",
     "punti": 5.38
    },
    {
-    "pos": 180,
+    "pos": 181,
     "nome": "DRAGHETTI ELEONORA",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Femminile",
     "punti": 5.38
    },
    {
-    "pos": 180,
+    "pos": 181,
     "nome": "FULCERI ASYA",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Femminile",
     "punti": 5.38
    },
    {
-    "pos": 183,
-    "nome": "DESTRI ADA",
-    "societa": "BORGATA MARINARA SAN TERENZO",
-    "categoria": "Seniores Femminile",
-    "punti": 5.33
-   },
-   {
-    "pos": 183,
+    "pos": 184,
     "nome": "PECUNIA GIADA",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Seniores Femminile",
@@ -6911,6 +7023,13 @@
    },
    {
     "pos": 225,
+    "nome": "CARLINI DALILA",
+    "societa": "APS POPOLARE MAROLA",
+    "categoria": "Seniores Femminile",
+    "punti": 3.2
+   },
+   {
+    "pos": 225,
     "nome": "BENVENUTI CHIARA",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Seniores Femminile",
@@ -6952,60 +7071,53 @@
     "punti": 3.2
    },
    {
-    "pos": 235,
+    "pos": 236,
     "nome": "ROVERSI AMBRA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 3.15
    },
    {
-    "pos": 235,
+    "pos": 236,
     "nome": "PORCELLI CINZIA",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 3.15
    },
    {
-    "pos": 237,
+    "pos": 238,
     "nome": "LO PICCOLO ELISABETTA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Femminile",
     "punti": 2.88
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "PANIZZA SAVINA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Femminile",
     "punti": 2.7
    },
    {
-    "pos": 239,
+    "pos": 240,
     "nome": "OLLI CLAUDIA",
     "societa": "ASD REMIERA GARDONE RIVIERA",
     "categoria": "Seniores Femminile",
     "punti": 2.4
    },
    {
-    "pos": 239,
+    "pos": 240,
     "nome": "FRASCHI GIULIA",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Femminile",
     "punti": 2.4
    },
    {
-    "pos": 241,
+    "pos": 242,
     "nome": "RIGANELLI BARBARA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Femminile",
     "punti": 2.25
-   },
-   {
-    "pos": 242,
-    "nome": "CARLINI DALILA",
-    "societa": "APS POPOLARE MAROLA",
-    "categoria": "Seniores Femminile",
-    "punti": 2.2
    },
    {
     "pos": 243,
@@ -7016,27 +7128,34 @@
    },
    {
     "pos": 244,
+    "nome": "TEDESCO ANNALISA",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 2
+   },
+   {
+    "pos": 245,
     "nome": "LONGHI DANIELA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Femminile",
     "punti": 1.95
    },
    {
-    "pos": 245,
+    "pos": 246,
     "nome": "GEMMA FRANCESCA",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Seniores Femminile",
     "punti": 1.75
    },
    {
-    "pos": 246,
+    "pos": 247,
     "nome": "CIGLIOLA DANIELA",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Seniores Femminile",
     "punti": 1.7
    },
    {
-    "pos": 247,
+    "pos": 248,
     "nome": "HUSTON ANGELA MARIE",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Femminile",
@@ -7044,48 +7163,55 @@
    },
    {
     "pos": 248,
+    "nome": "BERTOLUCCI VALENTINA",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Femminile",
+    "punti": 1.5
+   },
+   {
+    "pos": 250,
     "nome": "PIPANI ILARIA",
     "societa": "GRUPPO MANZONIANO LUCIE ASD",
     "categoria": "Seniores Femminile",
     "punti": 1.35
    },
    {
-    "pos": 248,
+    "pos": 250,
     "nome": "RUSCONI SIMONA",
     "societa": "GRUPPO MANZONIANO LUCIE ASD",
     "categoria": "Seniores Femminile",
     "punti": 1.35
    },
    {
-    "pos": 250,
+    "pos": 252,
     "nome": "SPORTARO ALICE",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Femminile",
     "punti": 1.15
    },
    {
-    "pos": 251,
+    "pos": 253,
     "nome": "TARTARINI MATILDE",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Seniores Femminile",
     "punti": 1.12
    },
    {
-    "pos": 251,
+    "pos": 253,
     "nome": "DE MARTINO ALESSIA",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Seniores Femminile",
     "punti": 1.12
    },
    {
-    "pos": 253,
+    "pos": 255,
     "nome": "SCHINCARIOL VANESSA",
     "societa": "ASD U.S. CARATE URIO 1895",
     "categoria": "Seniores Femminile",
     "punti": 1
    },
    {
-    "pos": 253,
+    "pos": 255,
     "nome": "VANINI CAROLINA",
     "societa": "ASD U.S. CARATE URIO 1895",
     "categoria": "Seniores Femminile",
@@ -7093,76 +7219,83 @@
    },
    {
     "pos": 255,
+    "nome": "BERLENGHI ALICE",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Femminile",
+    "punti": 1
+   },
+   {
+    "pos": 258,
     "nome": "MIRABELLI FRANCESCA",
     "societa": "SEZ. NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Femminile",
     "punti": 0.9
    },
    {
-    "pos": 256,
+    "pos": 259,
     "nome": "NERI LUDOVICA",
     "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Femminile",
     "punti": 0.62
    },
    {
-    "pos": 257,
-    "nome": "TEDESCO ANNALISA",
-    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "pos": 260,
+    "nome": "LO PRESTI LAURA",
+    "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Femminile",
     "punti": 0.5
    },
    {
-    "pos": 258,
+    "pos": 261,
     "nome": "CORRADINI SARA",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 0.47
    },
    {
-    "pos": 258,
+    "pos": 261,
     "nome": "RIZZI GIULIA",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Femminile",
     "punti": 0.47
    },
    {
-    "pos": 258,
+    "pos": 261,
     "nome": "DOSSI ELEONORA",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Femminile",
     "punti": 0.47
    },
    {
-    "pos": 258,
+    "pos": 261,
     "nome": "GASPARI ROBERTS",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Femminile",
     "punti": 0.47
    },
    {
-    "pos": 262,
+    "pos": 265,
     "nome": "COSTA MARIA LUDOVICA",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Seniores Femminile",
     "punti": 0
    },
    {
-    "pos": 262,
+    "pos": 265,
     "nome": "AGOSTINETTI CHIARA",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Femminile",
     "punti": 0
    },
    {
-    "pos": 262,
+    "pos": 265,
     "nome": "RAMELLA ALICE",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Seniores Femminile",
     "punti": 0
    },
    {
-    "pos": 262,
+    "pos": 265,
     "nome": "TRIPI SILVIA",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Seniores Femminile",
@@ -7190,42 +7323,42 @@
     "punti": 159.45
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "MORONI MATTHIAS",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 151.9
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "BAROCCI LORENZO",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 149.7
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "BOTTA DARIO",
     "societa": "CANOTTIERI ALDO MEDA CIMA",
     "categoria": "Seniores Maschile",
     "punti": 128.95
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "NICOLINI DARIO",
     "societa": "A.S.D. CLUB SPORTIVO URANIA",
     "categoria": "Seniores Maschile",
     "punti": 127.95
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "SPINELLI MICHELE",
     "societa": "A.S.D. CAN. FALCO DELLA RUPE NESSO",
     "categoria": "Seniores Maschile",
     "punti": 121.05
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "MARTUCCI MATTIA",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Maschile",
@@ -7646,269 +7779,269 @@
    },
    {
     "pos": 69,
+    "nome": "PUCCI NICOLÒ",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 36.85
+   },
+   {
+    "pos": 70,
     "nome": "CLAVARINO GIOVANNI",
     "societa": "SPORTIVA MURCAROLO A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 35.5
    },
    {
-    "pos": 70,
+    "pos": 71,
     "nome": "GAUTSCH PHILIPP",
     "societa": "A.S.D. CANOTTIERI AROLO",
     "categoria": "Seniores Maschile",
     "punti": 35.45
    },
    {
-    "pos": 70,
+    "pos": 71,
     "nome": "PASINI JACOPO",
     "societa": "A.S.D. CANOTTIERI OSTENO",
     "categoria": "Seniores Maschile",
     "punti": 35.45
    },
    {
-    "pos": 72,
+    "pos": 73,
+    "nome": "BELLA FRANCESCO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 35.38
+   },
+   {
+    "pos": 73,
+    "nome": "TURANO MATTEO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 35.38
+   },
+   {
+    "pos": 75,
     "nome": "DI MEO UMBERTO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 35.25
    },
    {
-    "pos": 72,
+    "pos": 75,
     "nome": "BRACONE GIUSEPPE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 35.25
    },
    {
-    "pos": 74,
+    "pos": 77,
+    "nome": "LUCCHINELLI ANDREA",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Seniores Maschile",
+    "punti": 35.2
+   },
+   {
+    "pos": 77,
+    "nome": "PISTARINO CESARE",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Seniores Maschile",
+    "punti": 35.2
+   },
+   {
+    "pos": 79,
     "nome": "MALAVASI ALBERTO",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 35.15
    },
    {
-    "pos": 75,
+    "pos": 80,
     "nome": "BAZZOLI FABIO",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Maschile",
     "punti": 34.95
    },
    {
-    "pos": 75,
+    "pos": 80,
     "nome": "MAFFIOLETTI THOMAS",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 34.95
    },
    {
-    "pos": 77,
-    "nome": "PUCCI NICOLÒ",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Maschile",
-    "punti": 34.65
-   },
-   {
-    "pos": 78,
+    "pos": 82,
     "nome": "CAMPITELLI ANTONIO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 34.35
    },
    {
-    "pos": 78,
+    "pos": 82,
     "nome": "PALLOTTA DARIO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 34.35
    },
    {
-    "pos": 80,
+    "pos": 84,
     "nome": "QUINTAVALLE LUCA",
     "societa": "ASSOCIAZIONE CANOTTIERI GIUDECCA",
     "categoria": "Seniores Maschile",
     "punti": 34.05
    },
    {
-    "pos": 81,
+    "pos": 85,
     "nome": "CARRARA GIANNI",
     "societa": "ASD BORGATA FEZZANO",
     "categoria": "Seniores Maschile",
     "punti": 33.55
    },
    {
-    "pos": 81,
-    "nome": "LUCCHINELLI ANDREA",
-    "societa": "ASD BORGATA FEZZANO",
-    "categoria": "Seniores Maschile",
-    "punti": 33.55
-   },
-   {
-    "pos": 81,
-    "nome": "PISTARINO CESARE",
-    "societa": "ASD BORGATA FEZZANO",
-    "categoria": "Seniores Maschile",
-    "punti": 33.55
-   },
-   {
-    "pos": 84,
+    "pos": 86,
     "nome": "MELEGARI GIOVANNI",
     "societa": "SPORTIVA MURCAROLO A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 33.2
    },
    {
-    "pos": 84,
+    "pos": 86,
     "nome": "GIANESIN MARCO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 33.2
    },
    {
-    "pos": 86,
+    "pos": 88,
+    "nome": "BONO ALESSIO",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Maschile",
+    "punti": 33
+   },
+   {
+    "pos": 89,
     "nome": "GIROLIMETTO DOMENICO",
     "societa": "A.S.D. CANOTTIERI STELLA",
     "categoria": "Seniores Maschile",
     "punti": 32.5
    },
    {
-    "pos": 87,
-    "nome": "BONO ALESSIO",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Seniores Maschile",
-    "punti": 32.45
-   },
-   {
-    "pos": 88,
+    "pos": 90,
     "nome": "FEDERICI GIORGIO ALBERTO",
     "societa": "B. M. CANALETTO G. GAROZZO ASD",
     "categoria": "Seniores Maschile",
     "punti": 32.02
    },
    {
-    "pos": 88,
+    "pos": 90,
     "nome": "MORI GIACOMO",
     "societa": "B. M. CANALETTO G. GAROZZO ASD",
     "categoria": "Seniores Maschile",
     "punti": 32.02
    },
    {
-    "pos": 88,
+    "pos": 90,
     "nome": "BASSO GIACOMO",
     "societa": "B. M. CANALETTO G. GAROZZO ASD",
     "categoria": "Seniores Maschile",
     "punti": 32.02
    },
    {
-    "pos": 88,
+    "pos": 90,
     "nome": "CAROPPO RICHIUSA",
     "societa": "B. M. CANALETTO G. GAROZZO ASD",
     "categoria": "Seniores Maschile",
     "punti": 32.02
    },
    {
-    "pos": 92,
+    "pos": 94,
     "nome": "FUSARO SIMONE",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 32
    },
    {
-    "pos": 93,
+    "pos": 95,
     "nome": "DIGIACOMO GIANLUCA",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 31.85
    },
    {
-    "pos": 93,
+    "pos": 95,
     "nome": "BORTONE GIANPIERO",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 31.85
    },
    {
-    "pos": 93,
+    "pos": 95,
     "nome": "CAROLI FABIO",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 31.85
    },
    {
-    "pos": 96,
+    "pos": 98,
     "nome": "DANFA MOUSTAPHA",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Seniores Maschile",
     "punti": 31.8
    },
    {
-    "pos": 97,
+    "pos": 99,
     "nome": "BASANA CHRISTIAN",
     "societa": "REMIERA CANOTTIERI CANNAREGIO A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 31.1
    },
    {
-    "pos": 98,
+    "pos": 100,
+    "nome": "BORSI ALESSIO",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Maschile",
+    "punti": 30.9
+   },
+   {
+    "pos": 100,
+    "nome": "BELVISO FILIPPO",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Maschile",
+    "punti": 30.9
+   },
+   {
+    "pos": 102,
     "nome": "FERRARI LORENZO",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Seniores Maschile",
     "punti": 30.88
    },
    {
-    "pos": 99,
+    "pos": 103,
     "nome": "CORRÀ EMILIANO",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 30.77
    },
    {
-    "pos": 100,
+    "pos": 104,
     "nome": "POLETTI STEFANO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 30.68
    },
    {
-    "pos": 101,
+    "pos": 105,
     "nome": "SPIRITO GRAZIANO",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Seniores Maschile",
     "punti": 30.6
    },
    {
-    "pos": 102,
+    "pos": 106,
     "nome": "LIBERATORE GIUSEPPE",
     "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Seniores Maschile",
     "punti": 30.43
-   },
-   {
-    "pos": 102,
-    "nome": "BELLA FRANCESCO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Maschile",
-    "punti": 30.43
-   },
-   {
-    "pos": 102,
-    "nome": "TURANO MATTEO",
-    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
-    "categoria": "Seniores Maschile",
-    "punti": 30.43
-   },
-   {
-    "pos": 105,
-    "nome": "BORSI ALESSIO",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Seniores Maschile",
-    "punti": 30.35
-   },
-   {
-    "pos": 105,
-    "nome": "BELVISO FILIPPO",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
-    "categoria": "Seniores Maschile",
-    "punti": 30.35
    },
    {
     "pos": 107,
@@ -7961,52 +8094,52 @@
    },
    {
     "pos": 114,
+    "nome": "MORI BIAGIO",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Seniores Maschile",
+    "punti": 28.62
+   },
+   {
+    "pos": 114,
+    "nome": "MORVILLO GIANMARIA",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Seniores Maschile",
+    "punti": 28.62
+   },
+   {
+    "pos": 116,
     "nome": "PETTINARI FABIO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 28.45
    },
    {
-    "pos": 115,
+    "pos": 117,
     "nome": "FLORIO ANDREA",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Seniores Maschile",
     "punti": 28.27
    },
    {
-    "pos": 115,
+    "pos": 117,
     "nome": "BARBINI ENRICO",
     "societa": "ASD BORGO CAPPUCCINI",
     "categoria": "Seniores Maschile",
     "punti": 28.27
    },
    {
-    "pos": 117,
+    "pos": 119,
     "nome": "BORRELLI BERNARDO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 28.05
    },
    {
-    "pos": 118,
+    "pos": 120,
     "nome": "CIRIMELE CARLO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 27.65
-   },
-   {
-    "pos": 119,
-    "nome": "MORI BIAGIO",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Seniores Maschile",
-    "punti": 27.52
-   },
-   {
-    "pos": 119,
-    "nome": "MORVILLO GIANMARIA",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Seniores Maschile",
-    "punti": 27.52
    },
    {
     "pos": 121,
@@ -8268,18 +8401,18 @@
     "punti": 19.3
    },
    {
-    "pos": 158,
+    "pos": 157,
+    "nome": "ROGGI MATTEO",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Seniores Maschile",
+    "punti": 19.3
+   },
+   {
+    "pos": 159,
     "nome": "SQUEO CORRADO",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Seniores Maschile",
     "punti": 19.25
-   },
-   {
-    "pos": 159,
-    "nome": "ROGGI MATTEO",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Seniores Maschile",
-    "punti": 18.75
    },
    {
     "pos": 160,
@@ -8577,111 +8710,111 @@
    },
    {
     "pos": 202,
+    "nome": "GERMANI RICCARDO",
+    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "categoria": "Seniores Maschile",
+    "punti": 14.75
+   },
+   {
+    "pos": 203,
     "nome": "BERGAMO ALAN",
     "societa": "A.S.D. DARIO SCHENONE FOCE",
     "categoria": "Seniores Maschile",
     "punti": 14.7
    },
    {
-    "pos": 203,
+    "pos": 204,
     "nome": "POLLIO ENZO",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Maschile",
     "punti": 14.4
    },
    {
-    "pos": 204,
+    "pos": 205,
     "nome": "DEL PRETE LUCA",
     "societa": "A.S.D. VOGATORI CITTA DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 14.35
    },
    {
-    "pos": 204,
+    "pos": 205,
     "nome": "LIGAS MARCO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Seniores Maschile",
     "punti": 14.35
    },
    {
-    "pos": 206,
+    "pos": 207,
     "nome": "ARDIZZOIA EMANUELE",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 14.3
    },
    {
-    "pos": 207,
+    "pos": 208,
     "nome": "FERRARI MICHELE",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Seniores Maschile",
     "punti": 14.25
    },
    {
-    "pos": 207,
+    "pos": 208,
     "nome": "MINERVINI CORRADO",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Seniores Maschile",
     "punti": 14.25
    },
    {
-    "pos": 209,
-    "nome": "GERMANI RICCARDO",
-    "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
+    "pos": 210,
+    "nome": "COSI ELIA",
+    "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
     "categoria": "Seniores Maschile",
-    "punti": 14.2
+    "punti": 14.22
    },
    {
-    "pos": 210,
+    "pos": 211,
     "nome": "OTTAVIANI MATTEO",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Seniores Maschile",
     "punti": 14.15
    },
    {
-    "pos": 211,
+    "pos": 212,
     "nome": "MAFFEZZOLI GIUSEPPE",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Maschile",
     "punti": 14
    },
    {
-    "pos": 211,
+    "pos": 212,
     "nome": "GIRELLI LUIGI",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Maschile",
     "punti": 14
    },
    {
-    "pos": 213,
+    "pos": 214,
     "nome": "GARGANO FILIPPO",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Maschile",
     "punti": 13.9
    },
    {
-    "pos": 214,
-    "nome": "COSI ELIA",
-    "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
-    "categoria": "Seniores Maschile",
-    "punti": 13.68
-   },
-   {
-    "pos": 214,
+    "pos": 215,
     "nome": "FRANDI MATTEO",
     "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
     "categoria": "Seniores Maschile",
     "punti": 13.68
    },
    {
-    "pos": 214,
+    "pos": 215,
     "nome": "BERTONERI NICOLA",
     "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
     "categoria": "Seniores Maschile",
     "punti": 13.68
    },
    {
-    "pos": 214,
+    "pos": 215,
     "nome": "SPITALE MATTIA",
     "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
     "categoria": "Seniores Maschile",
@@ -8822,97 +8955,104 @@
    },
    {
     "pos": 237,
+    "nome": "NICOLINI TOMMASO",
+    "societa": "APS POPOLARE MAROLA",
+    "categoria": "Seniores Maschile",
+    "punti": 10.88
+   },
+   {
+    "pos": 238,
     "nome": "DI CAPRIO EMANUEL",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 10.75
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "LEONE GIUSEPPE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "CONSALVO DANIELE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "PIETRONIRO LUIGI",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "PINTO ANGELO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "CONSALVO VALERIO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "BATTINI FILIPPO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "MURAZZO ENRICO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "ARDO MATTEO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "PALMIERI ALESSIO",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "CANONICO GIUSEPPE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "CALDERON GONZALO MATIAS",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 238,
+    "pos": 239,
     "nome": "CORTESE FRANCESCO",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 10.5
    },
    {
-    "pos": 250,
+    "pos": 251,
     "nome": "FRAQUELLI ANDREA",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
@@ -8920,731 +9060,724 @@
    },
    {
     "pos": 251,
+    "nome": "ZIGNEGO ALBERTO",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Seniores Maschile",
+    "punti": 10.4
+   },
+   {
+    "pos": 251,
+    "nome": "DE COLA MANUEL",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Seniores Maschile",
+    "punti": 10.4
+   },
+   {
+    "pos": 254,
+    "nome": "GAMBIRASIO PIETRO",
+    "societa": "LEGA NAVALE ITALIANA LERICI",
+    "categoria": "Seniores Maschile",
+    "punti": 10.38
+   },
+   {
+    "pos": 255,
     "nome": "BONOMELLI FABIO",
     "societa": "ASD VOGATORI TAVERNOLA",
     "categoria": "Seniores Maschile",
     "punti": 10.2
    },
    {
-    "pos": 251,
+    "pos": 255,
     "nome": "FANCIULLI DENNIS",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Seniores Maschile",
     "punti": 10.2
    },
    {
-    "pos": 251,
+    "pos": 255,
     "nome": "CIAURRO GIUSEPPE",
     "societa": "LEGA NAVALE ITALIANA SEZ. TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 10.2
    },
    {
-    "pos": 254,
+    "pos": 258,
     "nome": "PARABITA COSIMO",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 10.15
    },
    {
-    "pos": 254,
+    "pos": 258,
     "nome": "VILLANI EMANUELE",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 10.15
    },
    {
-    "pos": 256,
+    "pos": 260,
     "nome": "DE TADDEO FEDERICO",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 9.9
    },
    {
-    "pos": 257,
+    "pos": 261,
+    "nome": "DEVINCENZI LEONARDO",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Seniores Maschile",
+    "punti": 9.88
+   },
+   {
+    "pos": 262,
     "nome": "LADISA GIOVANNI",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 9.85
    },
    {
-    "pos": 257,
+    "pos": 262,
     "nome": "GATTI ALESSANDRO",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 9.85
    },
    {
-    "pos": 257,
+    "pos": 262,
     "nome": "BENEDETTO ARCANGELO",
     "societa": "A.S.D. VOGATORI CITTA DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 9.85
    },
    {
-    "pos": 260,
-    "nome": "GAMBIRASIO PIETRO",
-    "societa": "LEGA NAVALE ITALIANA LERICI",
-    "categoria": "Seniores Maschile",
-    "punti": 9.82
-   },
-   {
-    "pos": 260,
+    "pos": 265,
     "nome": "GHIRONI GIANCARLO",
     "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 9.82
    },
    {
-    "pos": 262,
+    "pos": 266,
+    "nome": "PAOLI FRANCESCO",
+    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
+    "categoria": "Seniores Maschile",
+    "punti": 9.8
+   },
+   {
+    "pos": 267,
     "nome": "ALUISINI GIACOMO",
     "societa": "G.S. MARINARO GUIDO RINGRESSI MUGGIANO",
     "categoria": "Seniores Maschile",
     "punti": 9.75
    },
    {
-    "pos": 263,
+    "pos": 268,
     "nome": "ACERBI GIULIO",
     "societa": "ASD BORGATA MARINARA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 9.62
    },
    {
-    "pos": 264,
+    "pos": 269,
     "nome": "BERTELLA FRANCESCO",
     "societa": "A.S.D. SPORTIVA VILLANELLA",
     "categoria": "Seniores Maschile",
     "punti": 9.5
    },
    {
-    "pos": 264,
+    "pos": 269,
     "nome": "TONOLI MASSIMO",
     "societa": "A.S.D. SPORTIVA VILLANELLA",
     "categoria": "Seniores Maschile",
     "punti": 9.5
    },
    {
-    "pos": 264,
+    "pos": 269,
     "nome": "CAMPETTI CRISTIAN",
     "societa": "A.S.D. SPORTIVA VILLANELLA",
     "categoria": "Seniores Maschile",
     "punti": 9.5
    },
    {
-    "pos": 267,
+    "pos": 272,
     "nome": "GALLI GIORGIO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 9.4
    },
    {
-    "pos": 268,
+    "pos": 273,
     "nome": "TREMOLANTI GIACOMO",
     "societa": "SEZ NAUTICA LABRONE QUARTIERI NORD",
     "categoria": "Seniores Maschile",
     "punti": 9.35
    },
    {
-    "pos": 269,
+    "pos": 274,
     "nome": "DEVOTO FEDERICO",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Seniores Maschile",
     "punti": 9.3
    },
    {
-    "pos": 270,
+    "pos": 275,
     "nome": "ZAPPELLI LUCA",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 9.2
    },
    {
-    "pos": 270,
+    "pos": 275,
     "nome": "BROGLIO GIACOMO",
     "societa": "ASD SPORT CLUB RENESE",
     "categoria": "Seniores Maschile",
     "punti": 9.2
    },
    {
-    "pos": 272,
+    "pos": 277,
+    "nome": "SILVI ALESSANDRO",
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "categoria": "Seniores Maschile",
+    "punti": 9.15
+   },
+   {
+    "pos": 277,
+    "nome": "GUASTINI LUCA",
+    "societa": "ASD BORGATA MARINARA LEGRAZIE",
+    "categoria": "Seniores Maschile",
+    "punti": 9.15
+   },
+   {
+    "pos": 279,
     "nome": "GIUSTO MASSIMILIANO",
     "societa": "NAUTICA VENEZIA ASD",
     "categoria": "Seniores Maschile",
     "punti": 9
    },
    {
-    "pos": 272,
+    "pos": 279,
     "nome": "ZORZI SANDRO",
     "societa": "REALE SOCIETA CANOTTIERI QUERINI",
     "categoria": "Seniores Maschile",
     "punti": 9
    },
    {
-    "pos": 274,
+    "pos": 281,
     "nome": "PANTANI YARI",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 8.95
    },
    {
-    "pos": 275,
+    "pos": 282,
     "nome": "OLEGGINI FILIPPO",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 8.8
    },
    {
-    "pos": 275,
+    "pos": 282,
     "nome": "CASSERI FEDERICO",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 8.8
    },
    {
-    "pos": 275,
+    "pos": 282,
     "nome": "GIACOMAZZI RICCARDO",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 8.8
    },
    {
-    "pos": 278,
-    "nome": "DEVINCENZI LEONARDO",
-    "societa": "A.S.D. FOSSAMASTRA",
-    "categoria": "Seniores Maschile",
-    "punti": 8.78
-   },
-   {
-    "pos": 278,
+    "pos": 285,
     "nome": "RONCALLO FRANCESCO",
     "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 8.78
    },
    {
-    "pos": 278,
+    "pos": 285,
     "nome": "GENTILE JACOPO",
     "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 8.78
    },
    {
-    "pos": 281,
-    "nome": "SILVI ALESSANDRO",
-    "societa": "ASD BORGATA MARINARA LEGRAZIE",
-    "categoria": "Seniores Maschile",
-    "punti": 8.6
-   },
-   {
-    "pos": 281,
-    "nome": "GUASTINI LUCA",
-    "societa": "ASD BORGATA MARINARA LEGRAZIE",
-    "categoria": "Seniores Maschile",
-    "punti": 8.6
-   },
-   {
-    "pos": 281,
+    "pos": 287,
     "nome": "CECCHI GIANLUCA",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Seniores Maschile",
     "punti": 8.6
    },
    {
-    "pos": 281,
+    "pos": 287,
     "nome": "DE GENNARO ALESSIO",
     "societa": "ASD BORGATA MARINARA LEGRAZIE",
     "categoria": "Seniores Maschile",
     "punti": 8.6
    },
    {
-    "pos": 285,
+    "pos": 289,
     "nome": "ENZO GIOVANNI",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 8.4
    },
    {
-    "pos": 285,
+    "pos": 289,
     "nome": "ORTICA ANDREA",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 8.4
    },
    {
-    "pos": 287,
-    "nome": "ZIGNEGO ALBERTO",
+    "pos": 291,
+    "nome": "BOSCHI NICOLO'",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Seniores Maschile",
-    "punti": 8.2
+    "punti": 8.18
    },
    {
-    "pos": 287,
-    "nome": "DE COLA MANUEL",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Seniores Maschile",
-    "punti": 8.2
-   },
-   {
-    "pos": 289,
+    "pos": 292,
     "nome": "MOLINARI DAMIANO",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 8.1
    },
    {
-    "pos": 289,
+    "pos": 292,
     "nome": "FERRARI RICCARCO",
     "societa": "A.S.D. CAN. FALCO DELLA RUPE NESSO",
     "categoria": "Seniores Maschile",
     "punti": 8.1
    },
    {
-    "pos": 289,
+    "pos": 292,
     "nome": "SCIARRETTA MATTIA",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 8.1
    },
    {
-    "pos": 289,
+    "pos": 292,
     "nome": "CARDANO LUIGI",
     "societa": "CUS BARI ASD",
     "categoria": "Seniores Maschile",
     "punti": 8.1
    },
    {
-    "pos": 293,
+    "pos": 296,
     "nome": "GELMINI UMBERTO",
     "societa": "A.S.D. SPORTIVA VILLANELLA",
     "categoria": "Seniores Maschile",
     "punti": 8
    },
    {
-    "pos": 294,
+    "pos": 297,
     "nome": "ASSANTINO GIUSEPPE",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.9
    },
    {
-    "pos": 294,
+    "pos": 297,
     "nome": "ANDREINI MATTEO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.9
    },
    {
-    "pos": 294,
+    "pos": 297,
     "nome": "OLIVAR MARK LORENZ",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.9
    },
    {
-    "pos": 297,
+    "pos": 300,
     "nome": "ROTONDO FRANCESCO",
     "societa": "G.S.D.CANOTTIERI VOLTRI",
     "categoria": "Seniores Maschile",
     "punti": 7.75
    },
    {
-    "pos": 298,
+    "pos": 301,
     "nome": "BARABINO DAVIDE",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 7.7
    },
    {
-    "pos": 299,
+    "pos": 302,
     "nome": "DE LUCA GREGORIO",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Seniores Maschile",
     "punti": 7.67
    },
    {
-    "pos": 300,
+    "pos": 303,
     "nome": "CIAMPI SIMONE",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 300,
+    "pos": 303,
     "nome": "MAGLIERI DARIO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 300,
+    "pos": 303,
     "nome": "VALLINI JACOPO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 300,
+    "pos": 303,
     "nome": "VALLI STEFANO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 300,
+    "pos": 303,
     "nome": "SCOLI ALESSIO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.45
    },
    {
-    "pos": 305,
+    "pos": 308,
     "nome": "MOROTTI EDOARDO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.4
    },
    {
-    "pos": 305,
+    "pos": 308,
     "nome": "SCORZA MASSIMO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.4
    },
    {
-    "pos": 305,
+    "pos": 308,
     "nome": "FARNESI MARCO SEBASTIANO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 7.4
    },
    {
-    "pos": 308,
+    "pos": 311,
     "nome": "FERLA SIMONE",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 7.35
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "BARANDONI SIMONE",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "SBRANA DANIELE",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "COLOMBI MATTIA",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "VITARELLI LAPO NICOLA",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "COLOMBI JACOPO",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "STEFANILE DAVIDE",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "BASTASI GABRIELE",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "GADDUCCI MATTEO",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "GADDUCCI FRANCESCO",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "CANGIALOSI PIETRO",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "FERRIO GUSTAVO",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "CHIUMENTO LUCA",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "GIARRI EMANUELE",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "ANTONIAZZI ELIA",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "QUERINI MARCO",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "GHEZZO MICHELE",
     "societa": "COMITATO CITTADINO ANTICHE REPUBBLICHE MARINARE 1",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 309,
+    "pos": 312,
     "nome": "SPOTORNO ALESSANDRO",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Seniores Maschile",
     "punti": 7.2
    },
    {
-    "pos": 326,
+    "pos": 329,
     "nome": "GANDOLFO MARCO",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Seniores Maschile",
     "punti": 7.1
    },
    {
-    "pos": 326,
+    "pos": 329,
     "nome": "ARCHETTI PAOLO",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 7.1
    },
    {
-    "pos": 326,
+    "pos": 329,
     "nome": "GUIZZETTI ALBERTO",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 7.1
    },
    {
-    "pos": 329,
+    "pos": 332,
     "nome": "BRACCHI DANILO",
     "societa": "PRO LOCO SIRMIONE A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 7
    },
    {
-    "pos": 330,
+    "pos": 333,
     "nome": "AGNESI MARCO",
     "societa": "CSI CALCIO SARNICO",
     "categoria": "Seniores Maschile",
     "punti": 6.97
    },
    {
-    "pos": 330,
+    "pos": 333,
     "nome": "SOARDI DIEGO",
     "societa": "CSI CALCIO SARNICO",
     "categoria": "Seniores Maschile",
     "punti": 6.97
    },
    {
-    "pos": 332,
+    "pos": 335,
     "nome": "FEDERICI MATTEO",
     "societa": "ASD REMIERA TOSCOLANO MADERNO",
     "categoria": "Seniores Maschile",
     "punti": 6.9
    },
    {
-    "pos": 333,
+    "pos": 336,
     "nome": "CACCHIONE GIUSEPPE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 6.8
    },
    {
-    "pos": 334,
+    "pos": 337,
     "nome": "ROVA NICHOLAS",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 6.55
    },
    {
-    "pos": 335,
-    "nome": "PAOLI FRANCESCO",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Seniores Maschile",
-    "punti": 6.5
-   },
-   {
-    "pos": 336,
+    "pos": 338,
     "nome": "CURZI LORENZO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 336,
+    "pos": 338,
     "nome": "CAROTI MASSIMO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 336,
+    "pos": 338,
     "nome": "CIVITILLO YURI",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 6.47
    },
    {
-    "pos": 339,
+    "pos": 341,
     "nome": "PIOLI LEONARDO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 6.4
    },
    {
-    "pos": 339,
+    "pos": 341,
     "nome": "OLIVINI MATTEO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 6.4
    },
    {
-    "pos": 339,
+    "pos": 341,
     "nome": "DEL TONGO DAVIDE",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 6.4
    },
    {
-    "pos": 339,
+    "pos": 341,
     "nome": "ROMOLI LORENZO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 6.4
    },
    {
-    "pos": 343,
+    "pos": 345,
     "nome": "BASSANI LUCA",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 6.3
    },
    {
-    "pos": 344,
+    "pos": 346,
     "nome": "SANGUINETI ANDREA",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 6.2
    },
    {
-    "pos": 344,
+    "pos": 346,
     "nome": "SOMMANI MATTEO",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 6.2
    },
    {
-    "pos": 346,
+    "pos": 348,
     "nome": "ALFAROLI GIOVANNI",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 6.05
    },
    {
-    "pos": 346,
+    "pos": 348,
     "nome": "NARDINI ALESSIO",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Seniores Maschile",
     "punti": 6.05
    },
    {
-    "pos": 346,
+    "pos": 348,
     "nome": "CORSINI ALESSIO",
     "societa": "A.S.D. FOSSAMASTRA",
     "categoria": "Seniores Maschile",
     "punti": 6.05
    },
    {
-    "pos": 349,
+    "pos": 351,
     "nome": "MANCINI MATTEO",
     "societa": "NAUTICA VENEZIA ASD",
     "categoria": "Seniores Maschile",
     "punti": 6
    },
    {
-    "pos": 349,
+    "pos": 351,
     "nome": "CAPUZZO EMANUELE",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 6
    },
    {
-    "pos": 349,
+    "pos": 351,
     "nome": "LITVINCHUK STANISLAU",
     "societa": "S.S.D. CANOTTIERI CORGENO",
     "categoria": "Seniores Maschile",
     "punti": 6
    },
    {
-    "pos": 352,
-    "nome": "BOSCHI NICOLO'",
-    "societa": "ASD SMS IV NOVEMBRE CADIMARE",
-    "categoria": "Seniores Maschile",
-    "punti": 5.97
-   },
-   {
-    "pos": 353,
+    "pos": 354,
     "nome": "STRUPENI CHRISTIAN",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 5.95
-   },
-   {
-    "pos": 354,
-    "nome": "NICOLINI TOMMASO",
-    "societa": "APS POPOLARE MAROLA",
-    "categoria": "Seniores Maschile",
-    "punti": 5.92
    },
    {
     "pos": 355,
@@ -9704,1602 +9837,1672 @@
    },
    {
     "pos": 363,
+    "nome": "PELOSI EMANUELE",
+    "societa": "APS POPOLARE MAROLA",
+    "categoria": "Seniores Maschile",
+    "punti": 5.22
+   },
+   {
+    "pos": 364,
     "nome": "CORSINI ANDREA",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Seniores Maschile",
     "punti": 5.2
    },
    {
-    "pos": 364,
+    "pos": 365,
     "nome": "GIANNINI EMILIO",
     "societa": "ASD PALIO DI TARANTO",
     "categoria": "Seniores Maschile",
     "punti": 5.1
    },
    {
-    "pos": 364,
+    "pos": 365,
     "nome": "MAZZUREGA ALESSIO",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 5.1
    },
    {
-    "pos": 364,
+    "pos": 365,
     "nome": "ZURLO MICHELE",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 5.1
    },
    {
-    "pos": 367,
+    "pos": 368,
     "nome": "MARINAI GABRIELE",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 5
    },
    {
-    "pos": 367,
+    "pos": 368,
     "nome": "MAFFEZZOLI ALESSANDRO",
     "societa": "ASS. SPORT. SCUOLA DEL REMO - VOGA VENETA",
     "categoria": "Seniores Maschile",
     "punti": 5
    },
    {
-    "pos": 367,
+    "pos": 368,
     "nome": "TURLA ALESSANDRO",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 5
    },
    {
-    "pos": 370,
+    "pos": 371,
     "nome": "BOTTESIN CRISTIAN",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 4.95
    },
    {
-    "pos": 370,
+    "pos": 371,
     "nome": "PERETTI MICHELE GUGLIELMO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 4.95
    },
    {
-    "pos": 370,
+    "pos": 371,
     "nome": "ROSSI ALBERTO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 4.95
    },
    {
-    "pos": 373,
+    "pos": 371,
+    "nome": "LAVALLE FRANCESCO",
+    "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 4.95
+   },
+   {
+    "pos": 375,
     "nome": "ROSSI NICOLA",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.92
    },
    {
-    "pos": 373,
+    "pos": 375,
     "nome": "SARDELLI DIEGO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.92
    },
    {
-    "pos": 373,
+    "pos": 375,
     "nome": "ROSSI TOMMASO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.92
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "LICATALOSI ANDREA",
     "societa": "CANOTTIERI GENOVESI ELPIS ASD",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "BARBIERI MIRKO",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "ROMANI LUCA",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "BELLANI EDOARDO",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "ROCCHI EDOARDO",
     "societa": "MANIFESTAZIONI REGATE EVENTI SOCIETA' SPORTIVA DIL1",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "PAGNI EDOARDO",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "MARGHERI EDOARDO",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "GRASSINI ANDREA",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 376,
+    "pos": 378,
     "nome": "BARBIERI DAVIDE",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 4.8
    },
    {
-    "pos": 385,
+    "pos": 387,
     "nome": "TINTI MICHELE",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Seniores Maschile",
     "punti": 4.72
    },
    {
-    "pos": 385,
+    "pos": 387,
     "nome": "CARLEVARIS LUCA",
     "societa": "UNIONE SPORTIVA TELLARO",
     "categoria": "Seniores Maschile",
     "punti": 4.72
    },
    {
-    "pos": 385,
+    "pos": 387,
     "nome": "GIACALONE GIUSEPPE",
     "societa": "UNIONE SPORTIVA TELLARO",
     "categoria": "Seniores Maschile",
     "punti": 4.72
    },
    {
-    "pos": 385,
+    "pos": 387,
     "nome": "DE ANGELIS SAMUELE",
     "societa": "UNIONE SPORTIVA TELLARO",
     "categoria": "Seniores Maschile",
     "punti": 4.72
    },
    {
-    "pos": 385,
+    "pos": 387,
     "nome": "CALLEA ANDREA",
     "societa": "UNIONE SPORTIVA TELLARO",
     "categoria": "Seniores Maschile",
     "punti": 4.72
    },
    {
-    "pos": 390,
-    "nome": "PELOSI EMANUELE",
-    "societa": "APS POPOLARE MAROLA",
-    "categoria": "Seniores Maschile",
-    "punti": 4.67
-   },
-   {
-    "pos": 391,
+    "pos": 392,
     "nome": "VALENTINI MARCO",
     "societa": "POLISPORTIVA VOGATORI TARAS ASD",
     "categoria": "Seniores Maschile",
     "punti": 4.65
    },
    {
-    "pos": 391,
+    "pos": 392,
     "nome": "TURLA MARIO",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 4.65
    },
    {
-    "pos": 393,
+    "pos": 394,
     "nome": "GOTTI STEFANO",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Maschile",
     "punti": 4.53
    },
    {
-    "pos": 394,
+    "pos": 395,
     "nome": "BANCHELLI LORENZO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 4.5
    },
    {
-    "pos": 394,
+    "pos": 395,
     "nome": "PESCE FEDERICO",
     "societa": "LEGA NAVALE ITALIANA RAPALLO",
     "categoria": "Seniores Maschile",
     "punti": 4.5
    },
    {
-    "pos": 394,
+    "pos": 395,
     "nome": "SOLARI GIOVANNI",
     "societa": "LEGA NAVALE ITALIANA RAPALLO",
     "categoria": "Seniores Maschile",
     "punti": 4.5
    },
    {
-    "pos": 394,
+    "pos": 395,
     "nome": "SOLARI ALEX",
     "societa": "LEGA NAVALE ITALIANA RAPALLO",
     "categoria": "Seniores Maschile",
     "punti": 4.5
    },
    {
-    "pos": 398,
+    "pos": 399,
     "nome": "NANNUCCI LORIS",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.42
    },
    {
-    "pos": 398,
+    "pos": 399,
     "nome": "TONI ALESSANDRO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.42
    },
    {
-    "pos": 398,
+    "pos": 399,
     "nome": "BALDI ALBERTO MARIA",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 4.42
    },
    {
-    "pos": 401,
+    "pos": 402,
     "nome": "ZANARELLA GIOVANNI",
     "societa": "CANOTTIERI ISPRA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 4.4
    },
    {
-    "pos": 402,
+    "pos": 403,
     "nome": "GILARDONI GIORGIO",
     "societa": "CENTRO REMIERO LAGO DI PUSIANO SEZ CANOTTAGGIO 0",
     "categoria": "Seniores Maschile",
     "punti": 4.35
    },
    {
-    "pos": 402,
+    "pos": 403,
     "nome": "MOZZANICA IRISH MASSIMILIANO",
     "societa": "CENTRO REMIERO LAGO DI PUSIANO SEZ CANOTTAGGIO 0",
     "categoria": "Seniores Maschile",
     "punti": 4.35
    },
    {
-    "pos": 404,
+    "pos": 405,
     "nome": "ARMANINI ANDREA",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 404,
+    "pos": 405,
     "nome": "LAVAGETTO LUCA",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 404,
+    "pos": 405,
     "nome": "MORTOLA MARCO",
     "societa": "A.D.S. SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Seniores Maschile",
     "punti": 4.2
    },
    {
-    "pos": 407,
+    "pos": 408,
     "nome": "TURLA MANUEL",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 4
    },
    {
-    "pos": 407,
+    "pos": 408,
     "nome": "TINTORI EDOARDO",
     "societa": "SEZ.NAUTICA BENCI CENTRO OVOSODO APS ASD",
     "categoria": "Seniores Maschile",
     "punti": 4
    },
    {
-    "pos": 409,
+    "pos": 410,
     "nome": "BENEDETTI LORENZO",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 3.6
    },
    {
-    "pos": 409,
+    "pos": 410,
     "nome": "GALATOLO ALESSANDRO",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 3.6
    },
    {
-    "pos": 409,
+    "pos": 410,
     "nome": "TERRAMOCCIA ROCCO",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 3.6
    },
    {
-    "pos": 409,
+    "pos": 410,
     "nome": "RUSSO GIAN MARCO",
     "societa": "REMIERA CAVALLINO",
     "categoria": "Seniores Maschile",
     "punti": 3.6
    },
    {
-    "pos": 413,
+    "pos": 414,
     "nome": "LONZI FEDERICO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 3.48
    },
    {
-    "pos": 413,
+    "pos": 414,
     "nome": "PAOLI LORENZO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 3.48
    },
    {
-    "pos": 413,
+    "pos": 414,
     "nome": "SACCARO GABRIEL",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 3.48
    },
    {
-    "pos": 413,
+    "pos": 414,
     "nome": "CARLESI ALESSANDRO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 3.48
    },
    {
-    "pos": 417,
+    "pos": 418,
     "nome": "CATTANEO LUCA",
     "societa": "GRUPPO MANZONIANO LUCIE ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.45
    },
    {
-    "pos": 418,
+    "pos": 419,
     "nome": "MONTANI PIETRO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 418,
+    "pos": 419,
     "nome": "BERGUGLIA NICCOLÒ",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 418,
+    "pos": 419,
     "nome": "MURRU FILIPPO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.38
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "MARONGIU MARCO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "RONDO LUCIO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "MAGNATTA ANDREA MARCO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "MALCOTTI ANDREA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "SEGGIO SEBASTIANO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "RUGA ANDREA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "GAGLIARDI LUCA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 421,
+    "pos": 422,
     "nome": "MICOTTI LUCA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.3
    },
    {
-    "pos": 429,
+    "pos": 422,
+    "nome": "VISCHIO NICHOLAS",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 3.3
+   },
+   {
+    "pos": 422,
+    "nome": "DANUBIO MATTIA",
+    "societa": "B.M.CANALETTO G.GAROZZO ASD",
+    "categoria": "Seniores Maschile",
+    "punti": 3.3
+   },
+   {
+    "pos": 432,
     "nome": "SIGNORELLI GABRIELE",
     "societa": "CERRO SPORTIVA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "MELOSI ALESSIO",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "TONINI SIMONE",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "STEFANINI MATTEO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "GARUCCIO FRANCESCO",
     "societa": "SOCIETA CANOTTIERI PONTEDERA ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "TRASO ANDREA",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "PERALTA FABIO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "GHELARDI EDOARDO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "LORI FRANCESCO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "VIGNA MARCO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 429,
+    "pos": 432,
     "nome": "ANTONI ALESSIO",
     "societa": "A.S.C. BILLI A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 3.2
    },
    {
-    "pos": 440,
+    "pos": 443,
     "nome": "MUSSIDA FRANCESCO",
     "societa": "A.S.D. CANOTTIERI AROLO",
     "categoria": "Seniores Maschile",
     "punti": 3
    },
    {
-    "pos": 440,
+    "pos": 443,
     "nome": "FALENI MATTEO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 3
    },
    {
-    "pos": 440,
+    "pos": 443,
     "nome": "MAZZUCCHELLI GABRIELE",
     "societa": "ASD POLISPORTIVA MONTE ISOLA 2002",
     "categoria": "Seniores Maschile",
     "punti": 3
    },
    {
-    "pos": 443,
+    "pos": 446,
     "nome": "BICHISECCHI ANDREA",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 2.98
    },
    {
-    "pos": 443,
+    "pos": 446,
     "nome": "CASTORINA SIMONE",
     "societa": "ASD BORGATA MARINARA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 2.98
    },
    {
-    "pos": 443,
+    "pos": 446,
     "nome": "CITO MATTIA",
     "societa": "ASD BORGATA MARINARA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 2.98
    },
    {
-    "pos": 443,
+    "pos": 446,
     "nome": "CAMBI JORDAN",
     "societa": "ASD BORGATA MARINARA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 2.98
    },
    {
-    "pos": 447,
+    "pos": 450,
     "nome": "LEMMI KEVIN",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 2.92
    },
    {
-    "pos": 448,
+    "pos": 451,
     "nome": "DOTTO FEDERICO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 2.9
    },
    {
-    "pos": 449,
+    "pos": 452,
     "nome": "CAPITANI CRISTIANO",
     "societa": "PALIO MARINARO CASTIGLIONE DELLA PESCAIA",
     "categoria": "Seniores Maschile",
     "punti": 2.8
    },
    {
-    "pos": 450,
+    "pos": 453,
     "nome": "LUBRANO LO BIANCO MIRCO",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Seniores Maschile",
     "punti": 2.75
    },
    {
-    "pos": 451,
+    "pos": 454,
     "nome": "DE CANDIA MAURO",
     "societa": "ASD VOGATORI MOLFETTA 1999",
     "categoria": "Seniores Maschile",
     "punti": 2.7
    },
    {
-    "pos": 451,
+    "pos": 454,
     "nome": "LA FORGIA GIACOMO",
     "societa": "ASD VOGATORI MOLFETTA 1999",
     "categoria": "Seniores Maschile",
     "punti": 2.7
    },
    {
-    "pos": 453,
+    "pos": 456,
     "nome": "PIAGGIO GIANMARCO",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Maschile",
     "punti": 2.55
    },
    {
-    "pos": 453,
+    "pos": 456,
     "nome": "SCERRA GIANLUCA",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Maschile",
     "punti": 2.55
    },
    {
-    "pos": 453,
+    "pos": 456,
     "nome": "LA FORGIA LUCA",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Seniores Maschile",
     "punti": 2.55
    },
    {
-    "pos": 453,
+    "pos": 456,
     "nome": "ARNOLD KONSTANTIN",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Maschile",
     "punti": 2.55
    },
    {
-    "pos": 457,
+    "pos": 460,
     "nome": "CASTELLI ALESSANDRO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 2.52
    },
    {
-    "pos": 458,
+    "pos": 461,
     "nome": "BERTOCCI GIACOMO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 2.5
    },
    {
-    "pos": 458,
+    "pos": 461,
     "nome": "MOLINARI STEFANO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 2.5
    },
    {
-    "pos": 458,
+    "pos": 461,
     "nome": "VOLPI MATTEO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 2.5
    },
    {
-    "pos": 461,
+    "pos": 464,
     "nome": "CIPOLLI DANIELE",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 2.48
    },
    {
-    "pos": 461,
+    "pos": 464,
     "nome": "TELLINI MATTEO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 2.48
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "ROSI GABRIELE",
     "societa": "RIONE FORTEZZA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "RICCI FLAVIO",
     "societa": "A.S.D. FEDERICO ANTONI",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "ROSI RICCARDO",
     "societa": "RIONE FORTEZZA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "PRATESI MICHELE",
     "societa": "CANOTTIERI SAN FRANCESCO PISA",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "SAGGESE VITO",
     "societa": "CANOTTIERI SAN FRANCESCO PISA",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "PERILLO LORENZO",
     "societa": "RIONE FORTEZZA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "PICCHIANTI TOMMASO",
     "societa": "RIONE FORTEZZA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "LUCIBELLO LUIGI",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "PROTO LUIGI",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "ABAGNALE GIOVANNI",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "ABBAGNALE VINCENZO",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "DI COLANDREA NUNZIO",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "MONFRECOLA SALVATORE",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "SCALZONE ALFONSO MARIA",
     "societa": "CIRCOLO CANOTTIERI ANTONIO OFFREDI ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "NICCOLA RICARDI",
     "societa": "CANOTTIERI ARNO ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 463,
+    "pos": 466,
     "nome": "TREZZI DAVIDE",
     "societa": "CERRO SPORTIVA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 2.4
    },
    {
-    "pos": 479,
+    "pos": 482,
     "nome": "CAPASSO FEDERICO",
     "societa": "ASD BORGATA MARINARA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 2.35
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "FAVAGROSSA MARCO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "ORSI JACOPO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "PICOTTI FRANCESCO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "BAZZURRO ELISABETTA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "CLERICI GABRIELE",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "VASCIAVEO DAVIDE",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 480,
+    "pos": 483,
     "nome": "GRIECO MATTEO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.25
    },
    {
-    "pos": 487,
+    "pos": 490,
     "nome": "BIRDIZAU SILVIU PETRU",
     "societa": "LEGA NAVALE ITALIANA RAPALLO",
     "categoria": "Seniores Maschile",
     "punti": 2.2
    },
    {
-    "pos": 488,
+    "pos": 491,
     "nome": "IAFFALDANO DAVIDE",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 2.1
    },
    {
-    "pos": 489,
+    "pos": 492,
     "nome": "LOCATELLI ALAIN",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Maschile",
     "punti": 2.08
    },
    {
-    "pos": 490,
+    "pos": 493,
     "nome": "HUSHI EDUARD",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Maschile",
     "punti": 2.05
    },
    {
-    "pos": 491,
+    "pos": 494,
     "nome": "BIANCHINI OMAR",
     "societa": "GRUPPO MANZONIANO LUCIE ASD",
     "categoria": "Seniores Maschile",
     "punti": 2.02
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "MESSINA MICHELE",
     "societa": "A.S.D. AMICI DELLA LUCIA",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "MELANI JACOPO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "BENVEMUTO EMANUELE",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "ORIGGI GABRIELE",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "CASTAGNETO DAVIDE",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 492,
+    "pos": 495,
     "nome": "SCHIAPPACASSE ANTONIO",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 2
    },
    {
-    "pos": 498,
+    "pos": 501,
     "nome": "CECIONI NICOLO'",
     "societa": "SEZ NAUTICHE RIUNITE ARDENZA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.98
    },
    {
-    "pos": 499,
+    "pos": 502,
     "nome": "MICA ERNAT",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 1.93
    },
    {
-    "pos": 499,
+    "pos": 502,
     "nome": "BATTINI ALESSANDRO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 1.93
    },
    {
-    "pos": 501,
+    "pos": 504,
     "nome": "MARCENARO GIOVANNI",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.9
    },
    {
-    "pos": 502,
+    "pos": 505,
     "nome": "CASSOTTA GIOVANNI",
     "societa": "APS POPOLARE MAROLA",
     "categoria": "Seniores Maschile",
     "punti": 1.88
    },
    {
-    "pos": 503,
+    "pos": 506,
     "nome": "PIZZOTTI EROS",
     "societa": "A.S.D. CANOTTIERI STELLA",
     "categoria": "Seniores Maschile",
     "punti": 1.8
    },
    {
-    "pos": 503,
+    "pos": 506,
     "nome": "MARTELLI FRANCESCO",
     "societa": "PORTO ANTICO PESCARA",
     "categoria": "Seniores Maschile",
     "punti": 1.8
    },
    {
-    "pos": 505,
+    "pos": 508,
+    "nome": "LANDI FRANCESCO",
+    "societa": "ASD BORGATA FEZZANO",
+    "categoria": "Seniores Maschile",
+    "punti": 1.65
+   },
+   {
+    "pos": 509,
     "nome": "ROSI GIACOMO",
     "societa": "RIONE CROCE A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.6
    },
    {
-    "pos": 505,
+    "pos": 509,
     "nome": "CIARCIA ALEX JUNIOR",
     "societa": "RIONE CROCE A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.6
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "SANDRI GABRIELE",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "MENELECCO STEFANO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "MORANDI LUCA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "NOVENTA GIACOMO",
     "societa": "ASD REMIERA TOSCOLANO MADERNO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "BERNINI SIMONE",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "ROSSI GABRIELE",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "ROMANACCI CHRISTIAN",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "BONACCORSI LORENZO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "TONOLI ALFREDO",
     "societa": "A.S.D. SPORTIVA VILLANELLA",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "BRUSCO GIACOMO",
     "societa": "PRO LOCO SIRMIONE A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "ALBERTI VIOLETTI RAFFAELE",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "PAOLINO ENRICO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "PARACCHINI GIOVANNI",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "TACCHINI MATTIA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "TARTAGLIONE MATTIA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "GIACOMELLO LUCA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 507,
+    "pos": 511,
     "nome": "COSTANZA NICOLA",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.5
    },
    {
-    "pos": 524,
+    "pos": 528,
     "nome": "REITSMA ERIK",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 1.48
    },
    {
-    "pos": 524,
+    "pos": 528,
     "nome": "SIMONI ALESSIO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 1.48
    },
    {
-    "pos": 526,
+    "pos": 530,
     "nome": "PARI DINO",
     "societa": "RIONE PILARELLA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.2
    },
    {
-    "pos": 526,
+    "pos": 530,
     "nome": "CASTELLO SALVATORE",
     "societa": "RIONE PILARELLA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.2
    },
    {
-    "pos": 526,
+    "pos": 530,
     "nome": "ACCOLLA JESAM",
     "societa": "RIONE PILARELLA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.2
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "TREZZI RICCARDO",
     "societa": "CERRO SPORTIVA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "PALMULLI STEFANO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "CAMPANA MARCO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "CALDANI ALBERTO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "SEGGIO ALESSANDRO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "VENTURA PAOLO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "ANTONIAZZI LORENZO",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "SELLA CHRISTIAN",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "LAVALLE FRANCESCO",
     "societa": "ASD SMS IV NOVEMBRE CADIMARE",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 529,
+    "pos": 533,
     "nome": "SPADACINI ACHILLE",
     "societa": "GRUPPO DIFESA TRADIZIONI PIAZZA -VILA ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.1
    },
    {
-    "pos": 539,
+    "pos": 533,
+    "nome": "CARPENA DANIELE",
+    "societa": "A.S.D. FOSSAMASTRA",
+    "categoria": "Seniores Maschile",
+    "punti": 1.1
+   },
+   {
+    "pos": 544,
     "nome": "CAPPAGLI MARTINO",
     "societa": "L.N.I. SEZ. GE SESTRI PONENTE ASD",
     "categoria": "Seniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 539,
+    "pos": 544,
     "nome": "AIELLO FILIPPO",
     "societa": "LEGA NAVALE ITALIANA LERICI",
     "categoria": "Seniores Maschile",
     "punti": 1.05
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "TENGATTINI DANIELE",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "LOBIANO FEDERICO",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "DOMENICHINI GIORGIO",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "TUPPUTI SALVATORE",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "GARDELLA DANIELE",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "FRESCHI TOMMASO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "DOCCINI EDOARDO",
     "societa": "ASD COMPAGNIA REMIERA LAVAGNESE",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "LAVAGNINO LUCA",
     "societa": "CIRCOLO PESCATORI DILETTANTI RAPALLESI",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "DE LORENZI LINO",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "BERSANI PAOLO ESTEFANO",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 541,
+    "pos": 546,
     "nome": "ZEROLLO EMANUELE",
     "societa": "LEGA NAVALE ITALIANA CHIAVARI -LAVAGNA",
     "categoria": "Seniores Maschile",
     "punti": 1
    },
    {
-    "pos": 552,
+    "pos": 557,
     "nome": "CAPPOLI FEDERICO",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Seniores Maschile",
     "punti": 0.9
    },
    {
-    "pos": 552,
+    "pos": 557,
     "nome": "D'ETTORRE GIANMARCO",
     "societa": "LEGA NAVALE ITALIANA - SEZIONE DI ORTONA",
     "categoria": "Seniores Maschile",
     "punti": 0.9
    },
    {
-    "pos": 552,
+    "pos": 557,
     "nome": "CALENDA LUIGI",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Seniores Maschile",
     "punti": 0.9
    },
    {
-    "pos": 552,
+    "pos": 557,
     "nome": "FORTUNATO MASSIMILIANO",
     "societa": "CANOTTIERI ORBETELLO",
     "categoria": "Seniores Maschile",
     "punti": 0.9
    },
    {
-    "pos": 552,
+    "pos": 557,
     "nome": "GOZZI FABIO",
     "societa": "A.S.D. PLINIO TORNO",
     "categoria": "Seniores Maschile",
     "punti": 0.9
    },
    {
-    "pos": 557,
+    "pos": 562,
     "nome": "CUSSOLOTTO MARCO",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 0.65
    },
    {
-    "pos": 557,
+    "pos": 562,
     "nome": "PICCOLI ANDREA",
     "societa": "ASSOCIAZIONE REMIERA PESCHIERA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 0.65
    },
    {
-    "pos": 557,
+    "pos": 562,
     "nome": "CANCELLI ROBERTO",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Seniores Maschile",
     "punti": 0.65
    },
    {
-    "pos": 557,
+    "pos": 562,
     "nome": "GHIRARDI GIUSEPPE",
     "societa": "A.S.D. GRUPPO SPORTIVO CLUSANINA",
     "categoria": "Seniores Maschile",
     "punti": 0.65
    },
    {
-    "pos": 561,
+    "pos": 566,
     "nome": "PINTON VALERIO",
     "societa": "UNIONE SPORTIVA PORTOVENERE ASD",
     "categoria": "Seniores Maschile",
     "punti": 0.57
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "CADEI THOMAS",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "GERVASINI MATTIA",
     "societa": "CERRO SPORTIVA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "DE MARIA STEFANO",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "MARIOTTI GIANLUCA",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "ZUCCHETTI ANDREA",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "TOLU ANTONIO LUSSORIO",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "ROSSETTI RAFFAELE",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "VALLI IVANA",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
+    "nome": "BERTACCHINI SIMONE",
+    "societa": "A.S.D. BORGATA MARINARA LA SPEZIA",
+    "categoria": "Seniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 567,
     "nome": "BRUNI TOMMASO",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "CONTE ALFONSO",
     "societa": "UNIONE SPORTIVA TELLARO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "PIETRA SILVIO",
     "societa": "BORGATA MARINARA SAN TERENZO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "PERDONCIN DAVIDE",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "BADI STEFANO",
     "societa": "CANOTTIERI GERMIGNAGA A.S.D.",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "ANDREETTI MICHEL MARIA",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "MINOLI IGNAZIO",
     "societa": "ASD CANOTTIERI PORTO CERESIO",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "CIACCIA OMAR",
     "societa": "CANOTTIERI CALDE ASD",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 562,
+    "pos": 567,
     "nome": "VARALLO NICOLO'",
     "societa": "A.S.D. CANOTTIERI VERBANESE",
     "categoria": "Seniores Maschile",
     "punti": 0.55
    },
    {
-    "pos": 579,
+    "pos": 567,
+    "nome": "PIETRA SILVIO",
+    "societa": "ASD BORGATA MARINARA LERICI",
+    "categoria": "Seniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 567,
+    "nome": "BIASIN GIACOMO",
+    "societa": "BORGATA MARINARA SAN TERENZO",
+    "categoria": "Seniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 567,
+    "nome": "SOMMELLA LORENZO",
+    "societa": "BORGATA MARINARA SAN TERENZO",
+    "categoria": "Seniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 567,
+    "nome": "VERNUCCIO CHRISTIAN",
+    "societa": "BORGATA MARINARA SAN TERENZO",
+    "categoria": "Seniores Maschile",
+    "punti": 0.55
+   },
+   {
+    "pos": 589,
     "nome": "TENGATTINI ALESSIO",
     "societa": "A.S.D. GRUPPO VOGATORI PARATICO",
     "categoria": "Seniores Maschile",
     "punti": 0.53
    },
    {
-    "pos": 579,
+    "pos": 589,
     "nome": "MAINETTI MARCO",
     "societa": "A.D.C. LA SPORTIVA DI LEZZENO",
     "categoria": "Seniores Maschile",
     "punti": 0.53
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "LARONZI DIEGO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "PARDINI LEONARDO",
     "societa": "A.S.PONTINO SAN MARCO",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "GRANATA ANTONIO RUBEN",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "RUM LORENZO",
     "societa": "ASD SEZ NAUTICA SAN JACOPO 1925 APS",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "MENA MARCO",
     "societa": "ASD VOGATORI TAVERNOLA",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "ZAPPARATA ANTONIO",
     "societa": "ASD SALVIANO",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 581,
+    "pos": 591,
     "nome": "ANTON FRANCO DALTON",
     "societa": "A.S.D.ROWING CLUB S. MICHELE G.S. A. MOLTEDO",
     "categoria": "Seniores Maschile",
     "punti": 0.5
    },
    {
-    "pos": 588,
+    "pos": 598,
     "nome": "ROSSINI ANDREA",
     "societa": "GRUPPO MANZONIANO LUCIE ASD",
     "categoria": "Seniores Maschile",
     "punti": 0.47
    },
    {
-    "pos": 588,
+    "pos": 598,
     "nome": "BALATTI FLAVIO",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Maschile",
     "punti": 0.47
    },
    {
-    "pos": 588,
+    "pos": 598,
     "nome": "SIBILLONI LUCA",
     "societa": "A.S.D. REMIERA I LAGHEE",
     "categoria": "Seniores Maschile",
     "punti": 0.47
    },
    {
-    "pos": 591,
+    "pos": 601,
     "nome": "PRIANO TOMASO",
     "societa": "G.S.D.CANOTTIERI VOLTRI",
     "categoria": "Seniores Maschile",
@@ -11327,42 +11530,42 @@
     "punti": 94.15
    },
    {
-    "pos": 4,
+    "pos": 2,
     "nome": "BALESTRA PRUDENZA",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Master Femminile",
     "punti": 82.9
    },
    {
-    "pos": 5,
+    "pos": 2,
     "nome": "PAPARELLA ISABELLA",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Master Femminile",
     "punti": 66.6
    },
    {
-    "pos": 6,
+    "pos": 2,
     "nome": "BARTALETTI ALESSIA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Master Femminile",
     "punti": 57.6
    },
    {
-    "pos": 7,
+    "pos": 2,
     "nome": "CAGGIANO DONATELLA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Master Femminile",
     "punti": 54.9
    },
    {
-    "pos": 7,
+    "pos": 2,
     "nome": "FRASSINI MARINA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Master Femminile",
     "punti": 54.9
    },
    {
-    "pos": 7,
+    "pos": 2,
     "nome": "MARMEGGI PAOLA",
     "societa": "CLUB DEL MARE A.S.D.",
     "categoria": "Master Femminile",
@@ -11783,17 +11986,17 @@
    },
    {
     "pos": 69,
+    "nome": "POLESCHI SPERANZA",
+    "societa": "LEGA NAVALE ITALIANA LERICI",
+    "categoria": "Master Femminile",
+    "punti": 18.75
+   },
+   {
+    "pos": 70,
     "nome": "CAPURSI MICHELA",
     "societa": "POLISPORTIVA VOGATORI TARAS ASD",
     "categoria": "Master Femminile",
     "punti": 18.5
-   },
-   {
-    "pos": 70,
-    "nome": "POLESCHI SPERANZA",
-    "societa": "LEGA NAVALE ITALIANA LERICI",
-    "categoria": "Master Femminile",
-    "punti": 18.25
    },
    {
     "pos": 71,
@@ -11916,17 +12119,17 @@
    },
    {
     "pos": 88,
+    "nome": "ALEOTTI BENEDETTA",
+    "societa": "LEGA NAVALE ITALIANA LERICI",
+    "categoria": "Master Femminile",
+    "punti": 13.95
+   },
+   {
+    "pos": 89,
     "nome": "CIMINI DANIELA",
     "societa": "ASD VOGATORI TERMOLI",
     "categoria": "Master Femminile",
     "punti": 13.9
-   },
-   {
-    "pos": 89,
-    "nome": "ALEOTTI BENEDETTA",
-    "societa": "LEGA NAVALE ITALIANA LERICI",
-    "categoria": "Master Femminile",
-    "punti": 13.45
    },
    {
     "pos": 90,
@@ -12021,31 +12224,31 @@
    },
    {
     "pos": 103,
+    "nome": "CASTELLANOTTI VALENTINA",
+    "societa": "LEGA NAVALE ITALIANA LERICI",
+    "categoria": "Master Femminile",
+    "punti": 10.93
+   },
+   {
+    "pos": 104,
     "nome": "MAZZULLO VALENTINA",
     "societa": "PORTO ANTICO PESCARA",
     "categoria": "Master Femminile",
     "punti": 10.8
    },
    {
-    "pos": 104,
+    "pos": 105,
     "nome": "CULLY MARIE HALANE",
     "societa": "S.S.D. CANOTTIERI DE BASTIANI ANGERA",
     "categoria": "Master Femminile",
     "punti": 10.7
    },
    {
-    "pos": 105,
+    "pos": 106,
     "nome": "DE LAURENTIIS MARIA LAURA",
     "societa": "ASD CANOTTIERI ORTONA",
     "categoria": "Master Femminile",
     "punti": 10.5
-   },
-   {
-    "pos": 106,
-    "nome": "CASTELLANOTTI VALENTINA",
-    "societa": "LEGA NAVALE ITALIANA LERICI",
-    "categoria": "Master Femminile",
-    "punti": 10.43
    },
    {
     "pos": 107,
@@ -12300,42 +12503,42 @@
     "punti": 91.12
    },
    {
-    "pos": 4,
+    "pos": 3,
     "nome": "DI PARDO MICHELE",
     "societa": "ASSOCIAZIONE REMIERA VASTESE",
     "categoria": "Master Maschile",
     "punti": 75.45
    },
    {
-    "pos": 5,
+    "pos": 3,
     "nome": "FANTONI GABRIELE",
     "societa": "CANOTTIERI PALLANZA ASD",
     "categoria": "Master Maschile",
     "punti": 74.55
    },
    {
-    "pos": 6,
+    "pos": 3,
     "nome": "PALMIERI GIOVANNI",
     "societa": "LEGA NAVALE ITALIANA SEZIONE DI MOLFETTA",
     "categoria": "Master Maschile",
     "punti": 74.25
    },
    {
-    "pos": 7,
+    "pos": 3,
     "nome": "MEZZANOTTE DANIELE",
     "societa": "CERRO SPORTIVA A.S.D.",
     "categoria": "Master Maschile",
     "punti": 73.97
    },
    {
-    "pos": 8,
+    "pos": 3,
     "nome": "POLLIO ENZO",
     "societa": "A.D.S.SCALO QUINTO GIACOMO BERAGNOLI",
     "categoria": "Master Maschile",
     "punti": 70.05
    },
    {
-    "pos": 9,
+    "pos": 3,
     "nome": "TADDEO ROBERTO",
     "societa": "ASSOCIAZIONE REMIERA VASTESE",
     "categoria": "Master Maschile",
@@ -13818,6 +14021,18 @@
  ],
  "notizie": [
   {
+   "titolo": "Buone feste dalla FICSF!",
+   "url": "https://ficsf.it/2026/12/buone-feste-dalla-ficsf-3/",
+   "data": "2026-12-24",
+   "club": false
+  },
+  {
+   "titolo": "Online il calendario 2027",
+   "url": "https://ficsf.it/2026/12/online-il-calendario-2027/",
+   "data": "2026-12-23",
+   "club": false
+  },
+  {
    "titolo": "Quinta Edizione “Babbo Natale che arriva dal fiume” – Pescara",
    "url": "https://ficsf.it/2026/12/quinta-edizione-babbo-natale-che-arriva-dal-fiume-pescara/",
    "data": "2026-12-18",
@@ -13878,18 +14093,6 @@
    "club": false
   },
   {
-   "titolo": "Aggiornato l’Archivio grazie al contributo di Flavio Lucca",
-   "url": "https://ficsf.it/2026/12/aggiornato-larchivio-grazie-al-contributo-di-flavio-lucca/",
-   "data": "2026-12-01",
-   "club": false
-  },
-  {
-   "titolo": "Corso formazione allenatori primo livello F.I.C.S.F. 2026",
-   "url": "https://ficsf.it/2026/11/corso-formazione-allenatori-primo-livello-f-i-c-s-f-2026/",
-   "data": "2026-11-26",
-   "club": false
-  },
-  {
    "titolo": "Gran Fondo Jole Elba: tutti i vincitori della gara di Porto Ceresio",
    "url": "https://ficsf.it/2026/10/gran-fondo-jole-elba-tutti-i-vincitori-della-gara-di-porto-ceresio/",
    "data": "2026-10-26",
@@ -13938,8 +14141,9 @@
    "club": false
   }
  ],
- "stato": "parziale",
- "messaggio": "Ultimo controllo: pagina classifiche non raggiungibile (Nessuna pagina classifiche con PDF trovata). Restano i dati letti in precedenza.",
- "aggiornato": "2026-12-24T05:24:46+00:00",
- "controllato": "2026-12-24T05:24:46+00:00"
+ "pagina": "https://ficsf.it/classifiche/classifiche-2026/",
+ "stato": "ok",
+ "messaggio": "",
+ "aggiornato": "2026-12-26T11:14:02+00:00",
+ "controllato": "2026-12-26T11:14:02+00:00"
 }
